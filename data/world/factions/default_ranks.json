@@ -29,6 +29,8 @@
 		"guardHighDeputyExecutor":{"name":"Haut Exécuteur Adjoint de la Garde"},
 
 		"citizen":{"name":"Citoyen"},
+		"executive":{"name":"Directeur"},
+		"seniorExecutive":{"name":"Directeur Senior"},
 		"agent":{"name":"Agent"},
 		"specialAgent":{"name":"Agent Spécial"},
 
@@ -40,11 +42,14 @@
 		"father":{"name":"Père"},
 		"mother":{"name":"Mère"},
 		"elder":{"name":"Ancien"},
-
+		"aristocrat":{"name":"Aristocrate"},
 		"terrorist":{"name":"Terroriste"},
 		"freedomFighter":{"name":"Combattant de la Liberté"},
 		"clone":{"name":"Clone"},
 
+		"artificialIntelligence":{"name":"Intelligence Artificielle"},
+		"criminal":{"name":"Criminel"},
+		"fugitive":{"name":"Fugitif"}
 	},
 
 	"posts":{
@@ -66,7 +71,7 @@
 		"medicalSupplier":{"name":"Fournisseur Médical"},
 
 		"administrator":{"name":"Administrateur"},
-		"military_administrator":{"name":"Administrateur"},
+		"militaryAdministrator":{"name":"Gouverneur Militaire"},
 		"freeAdmin":{"name":"Administrateur Indépendant"},
 
 		"guildMaster":{"name":"Maître de Guilde"},
@@ -78,12 +83,14 @@
 		"spacer":{"name":"Spacien"},
 
 		"genericMilitary":{"name":"Commandant"},
+		"marineSquadLeader":{"name":"Sergent"},
 
 		"trader":{"name":"Marchand"},
 		"merchant":{"name":"Négociant"},
 		"investor":{"name":"Investisseur"},
 		"commodities_agent":{"name":"Agent en Matières Premières"},
 		"entrepreneur":{"name":"Entrepreneur"},
+		"nanoforge_engineer":{"name":"Ingénieur Nanoforge"},
 
 		"shady":{"name":"Individu Louche"},
 		"gangster":{"name":"Gangster"},
@@ -107,6 +114,7 @@
 		"provost":{"name":"Prévôt"},
 		"academician":{"name":"Académicien"},
 
+		"securityChief":{"name":"Chef de la Sécurité"},
 		"doctor":{"name":"Docteur"},
 		"hacker":{"name":"Hacker"},
 		"hermit":{"name":"Ermite"},
@@ -118,7 +126,9 @@
 		"unknown":{"name":"Inconnu"},
 		"aristocrat":{"name":"Aristocrate"},
 
+		"curate":{"name":"Curé"},
 		"synodSubcurate":{"name":"Sous-cure du Synode"},
+		"subcurate":{"name":"Sous-curé"},
 		"archcurate":{"name":"Archicure"},
 		"heretic":{"name":"Hérétique"},
 		"shrinePriest":{"name":"Curé Sacraria"},
@@ -126,5 +136,14 @@
 		"initiate":{"name":"Initié"},
 		"novice":{"name":"Novice"},
 		"pilgrim":{"name":"Pèlerin"},
+
+		"personnelOfficer":{"name":"Officier du Personnel"},
+		"underworldBoss":{"name":"Parrain de la Pègre"},
+		"associate_academician":{"name":"Académicien Associé"},
+		"assistant_academician":{"name":"Académicien Assistant"},
+		"exile":{"name":"Exilé"},
+		"gammaCore":{"name":"Noyau Gamma"},
+		"betaCore":{"name":"Noyau Bêta"},
+		"alphaCore":{"name":"Noyau Alpha"}
 	},
 }

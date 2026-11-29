@@ -47,11 +47,11 @@
         },
         "tooltipBuy": {
             "title": "Acheter",
-            "body": "Acheter ce %s pour %d crédits."
+            "body": "Acheter ce %s pour %s crédits."
         },
         "tooltipSell": {
             "title": "Vendre",
-            "body": "Vendre ce %s pour %d crédits."
+            "body": "Vendre ce %s pour %s crédits."
         },
         "tooltipTake": {
             "title": "Prendre",
