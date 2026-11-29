@@ -1,11 +1,11 @@
 # Jouez à Starsector en français
 
-> 40 000+ dialogues, missions, Codex, compétences traduits.
-> Compatible 0.98a-RC8
+> 40 000+ dialogues, missions, Codex, compétences traduits, conclusion de la crise du Diktat comprise.
+> Compatible **Starsector 0.98.5a-RC9**
 
 [![⬇ Télécharger⬇](https://img.shields.io/github/v/release/mipsou/starsector_lang_pack_fr?style=for-the-badge&label=⬇%20Télécharger⬇&color=brightgreen)](https://github.com/mipsou/starsector_lang_pack_fr/releases/latest)
 ![Téléchargements](https://img.shields.io/github/downloads/mipsou/starsector_lang_pack_fr/total?style=for-the-badge&label=Téléchargements&color=blue)
-![Starsector](https://img.shields.io/badge/Starsector-0.98a--RC8-orange?style=for-the-badge)
+![Starsector](https://img.shields.io/badge/Starsector-0.98.5a--RC9-orange?style=for-the-badge)
 ![License](https://img.shields.io/badge/License-EUPL%201.2-blue?style=for-the-badge)
 
 ---
@@ -22,6 +22,7 @@
 | Contenu | Fichiers | État |
 |---------|----------|------|
 | Dialogues de campagne | rules.csv (40 000+ lignes) | ✅ |
+| Conclusion de la crise du Diktat (0.98.5a) | rules/askoniaCrisis2.csv (4 800 dialogues) | ✅ |
 | Interface, tooltips, tips | strings.json, tooltips.json, tips.json | ✅ |
 | Codex (descriptions, armes, vaisseaux) | descriptions.csv | ✅ |
 | Compétences (40 skills) | skill_data.csv | ✅ |
@@ -49,4 +50,4 @@ Certains textes restent en anglais car ils sont codés en dur dans le moteur Jav
 
 ## Licence
 
-[EUPL 1.2](LICENSE)
+[EUPL 1.2](LICENSE). Le code source du plugin Java est dans [`src/`](src/).
