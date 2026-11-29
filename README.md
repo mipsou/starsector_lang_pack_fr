@@ -1,11 +1,11 @@
 # Jouez à Starsector en français
 
 > 40 000+ dialogues, missions, Codex, compétences traduits, conclusion de la crise du Diktat comprise.
-> Compatible **Starsector 0.98.5a-RC9**
+> Compatible **Starsector 0.98.5a (hotfix RC9)**
 
 [![⬇ Télécharger⬇](https://img.shields.io/github/v/release/mipsou/starsector_lang_pack_fr?style=for-the-badge&label=⬇%20Télécharger⬇&color=brightgreen)](https://github.com/mipsou/starsector_lang_pack_fr/releases/latest)
 ![Téléchargements](https://img.shields.io/github/downloads/mipsou/starsector_lang_pack_fr/total?style=for-the-badge&label=Téléchargements&color=blue)
-![Starsector](https://img.shields.io/badge/Starsector-0.98.5a--RC9-orange?style=for-the-badge)
+![Starsector](https://img.shields.io/badge/Starsector-0.98.5a%20hotfix%20RC9-orange?style=for-the-badge)
 ![License](https://img.shields.io/badge/License-EUPL%201.2-blue?style=for-the-badge)
 
 ---

@@ -2,7 +2,7 @@
 
 ## [v2.1.0] - 2026-11-28
 
-> Compatible **Starsector 0.98.5a-RC9**. Inclut tout le contenu des v2.0.16 et v2.0.17, jamais publiées. QA validée : 3 sessions de jeu consécutives depuis zéro avec Nexerelin + LazyLib + MagicLib + LunaLib, zéro crash.
+> Compatible **Starsector 0.98.5a (hotfix RC9)**. Inclut tout le contenu des v2.0.16 et v2.0.17, jamais publiées. QA validée : 3 sessions de jeu consécutives depuis zéro avec Nexerelin + LazyLib + MagicLib + LunaLib, zéro crash.
 
 ### Ajouté — Contenu de la 0.98.5a traduit
 
@@ -15,7 +15,7 @@
 
 ### Corrigé — Compatibilité 0.98.5a
 
-- **Dialogues** : la logique (conditions, déclencheurs, scripts) est celle de la 0.98.5a-RC9. Avec la 0.98a, le pack ramenait 309 dialogues à leur ancienne logique et annulait des correctifs du jeu (boucles, choix menant nulle part, Volturn, Hector…).
+- **Dialogues** : la logique (conditions, déclencheurs, scripts) est celle de la 0.98.5a (hotfix RC9). Avec la 0.98a, le pack ramenait 309 dialogues à leur ancienne logique et annulait des correctifs du jeu (boucles, choix menant nulle part, Volturn, Hector…).
 - 119 dialogues supprimés par le jeu ne sont plus livrés ; 1 005 lignes recopiées telles quelles du jeu ne sont plus livrées (le jeu utilise directement les siennes, rien ne change en partie).
 - 359 textes dont l'anglais a changé ont été revus : 179 simples coquilles (traduction conservée), 98 retraduits, 92 jeux de réponses reconstruits sur les nouveaux identifiants, 19 scripts fusionnés.
 - **Infobulles d'achat et de vente de vaisseaux** : format aligné sur le jeu (`%s`).
