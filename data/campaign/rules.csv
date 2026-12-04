@@ -8730,7 +8730,7 @@ BFFImpBuyerOfferMillion,DialogOptionSelected,$option == bffi_mpBuyerCredits1m,"$
 $madeOffer = true 0
 AdjustRepPerson menes_yaribay FRIENDLY 1
 $option = bffi_mpBuyerVeracity2 0
-FireBest DialogOptionSelected","""Un million de crédits."" Menes can't help but allow a glowing smile to break across his face.",,
+FireBest DialogOptionSelected","""Un million de crédits."" Menes ne peut s'empêcher de laisser un sourire radieux illuminer son visage.",,
 BFFImpBuyerVeracity2,DialogOptionSelected,$option == bffi_mpBuyerVeracity2,FireAll BFFImpBuyerHub2Opts,"""Je vois que vous êtes un négociant pragmatique. Sceptique, même,"" dit-il. ""C'est compréhensible chez un spacer. Je connais bien le genre de personnages auxquels vous devez avoir affaire : des officiers corrompus de l'Hégémonie, des pirates, ... de perfides fanatiques Pather assoiffés de sang,"" il jette un rapide coup d'oeil à Bornanew pour voir s'il a percé la carapace du Chevalier.
 
 $global.jethroName contemple sereinement le gant et, selon toute apparence, n'écoute que d'une oreille.",,
@@ -9237,11 +9237,11 @@ BFFImenesPPtalkOptD,BFFImenesPPtalkOpts,"!$player.bffi_betrayedMenesToHorus
 !$saidOpening",,,"bffi_menesPPoptD:""Peut-être devrais-je vous contacter une autre fois...""",
 BFFImenesPPtalkOptE,BFFImenesPPtalkOpts,$bffi_stage == TALK_TO_ULMUS_POND,,,"bffi_menesPPaskUlmus:""Vous ne sauriez pas par hasard où je pourrais trouver Ulmus Pond ?""",
 BFFImenesPPraidA1,DialogOptionSelected,$option == bffi_menesPPoptA,"$option = bffi_menesPPinsideJob 0
-FireBest DialogOptionSelected","A joyless smirk flits over his face. 
+FireBest DialogOptionSelected","Un rictus sans joie passe sur son visage. 
 
 ""Mais vous, non. Les assaillants étaient prudents, très prudents. Prudents."" Il vous fixe un long moment, respirant lourdement. Dans son verre, peut-être ? ",,
 BFFImenesPPgenericB1,DialogOptionSelected,$option == bffi_menesPPoptB,"$option = bffi_menesPPinsideJob 0
-FireBest DialogOptionSelected","A troubled look crosses his face. 
+FireBest DialogOptionSelected","Un air troublé passe sur son visage. 
 
 ""Votre inquiétude est..."" il détourne le regard, et le moment s'étire. Il respire lourdement. Dans son verre, peut-être ? ",,
 BFFImenesPPraidC1,DialogOptionSelected,"$option == bffi_menesPPoptC
@@ -9256,7 +9256,7 @@ FireBest DialogOptionSelected","""Alors vous êtes au courant,"" ses sourcils se
 BFFImenesPPgenericD1,DialogOptionSelected,$option == bffi_menesPPoptD,"$option = bffi_menesPPinsideJob 0
 FireBest DialogOptionSelected","""Non !"" dit-il trop fort, et en s'en rendant compte, se reprend, ""Non. Maintenant c'est bien. Nous devons parler, vous et moi.""
 
-Menes is breathing heavily. Into his drink, perhaps.",,
+Menes respire lourdement. Dans son verre, peut-être.",,
 BFFImenesPPinsideJob,DialogOptionSelected,$option == bffi_menesPPinsideJob,$saidOpening = true 0,"""Mon chef de la sécurité soupçonne un travail de l'intérieur. Trahison, capitaine, voilà ce que cela signifie.""","bffi_menesPPinsideJob2a:(gasp and look shocked)
 bffi_menesPPinsideJob2b:""Votre chef pourrait couvrir sa propre défaillance massive de sécurité.""
 bffi_menesPPinsideJob2c:""Maintenant que vous en parlez, cet Ulmus Pond semblait un peu bizarre...""",
@@ -9312,7 +9312,7 @@ FireBest BFFIpartyOutro1buyerCheck","Enfin vous vous retrouvez dans votre navett
 
 Bornanew place une gourde d'eau froide dans votre main, puis pose un récipient de confinement transparent, du type utilisé par les récupérateurs pour les échantillons biologiques, sur le siège à côté de vous. Éclairé par les bandes lumineuses intégrées du récipient, le gant semble reposer dans un reliquaire brillant d'une lumière sainte.
 
-""Physical evidence,"" Bornanew says, seeing your look. ""Nothing more.""","bffi_partyOutro2c:""Merci. Que pensez-vous de cet Ulmus Pond ?""
+""Des preuves matérielles,"" dit Bornanew en voyant votre regard. ""Rien de plus.""","bffi_partyOutro2c:""Merci. Que pensez-vous de cet Ulmus Pond ?""
 bffi_partyOutro3:Continuer",
 BFFIpartyOutro1horus,DialogOptionSelected,"$option == bffi_partyOutro1
 $global.bffi_intendToTalkHorus",,"Vous placez le gant dans un récipient de confinement transparent, du type utilisé par les récupérateurs pour les échantillons biologiques. Éclairé par les bandes lumineuses intégrées du récipient, le gant semble reposer dans un reliquaire brillant d'une lumière sainte.
@@ -11441,7 +11441,7 @@ $global.bffi_destroyedStationEarly score:10",,"L'Excubitor Orbis n'avait jamais 
 Bornanew s'avance. ""Nous avons remonté la source de la fausse relique jusqu'à une nanoforge opérée par des hérétiques du soi-disant Sentier Luddique. Une station aux confins lointains, dans le $bffi_patherStationSystem.""",bffi_deliverKeepfaithCheck2destroyed:Continuer,"# blew up the station, oops
 # bornanew alive
 # keepfaith escaped"
-BFFIdeliverToOakKeepfaithCheckB2,DialogOptionSelected,$option == bffi_deliverKeepfaithCheck2destroyed,,"Il vous regarde. ""La station, et la nanoforge, ont été anéanties. Nous n'avons pas trouvé de preuve d'une taupe dans la Cathédrale du Saint Exode. Humblement, sir, si vous permettez-""
+BFFIdeliverToOakKeepfaithCheckB2,DialogOptionSelected,$option == bffi_deliverKeepfaithCheck2destroyed,,"Il vous regarde. ""La station, et la nanoforge, ont été anéanties. Nous n'avons pas trouvé de preuve d'une taupe dans la Cathédrale du Saint Exode. Humblement, monsieur, si vous permettez-""
 
 Les yeux d'Oak se plissent, ce qui suffit à provoquer le silence. La greffière d'Oak regarde alternativement l'un et l'autre avec curiosité, mais garde elle aussi sa langue.",bffi_deliverGloveCheck:Continuer,
 BFFIdeliverToOakKeepfaithCheckBbb,DialogOptionSelected,"$option == bffi_deliverKeepfaithCheck

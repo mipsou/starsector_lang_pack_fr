@@ -11,6 +11,7 @@
 - **Combat** : « Vos forces ont été écrasées », « Votre camp a été défait » au lieu de « Your forces were écrasée » ; « La flotte Ligue Persane », « Le vaisseau », « Votre flotte » au lieu de « La fleet », « Votre ship » (#26).
 - « indépendant » et « réfugié » accentués (« sous contrôle indépendant »).
 - **166 dialogues tronqués complétés** (quête de l'Académie de Galatia et d'Elek, épaves, missions de Bornanew) : la traduction s'arrêtait en pleine phrase ou sautait des paragraphes. Une option de la recherche des sondes, réduite à « Continuer », retrouve sa réplique.
+- **Quête de Bornanew et Menes** : 6 phrases courtes restées en anglais au milieu du français (« A troubled look crosses his face. ») sont traduites.
 - **Quête du Hamatsu** : les répliques sont entre guillemets doubles comme dans le reste du jeu (13 textes).
 - **128 dialogues gardaient des paragraphes, options ou messages en anglais** au milieu du français : traduits (#165).
 - **Surlignages** : 179 dialogues surlignaient des mots anglais absents du texte français (montants, noms) ; ils surlignent de nouveau le bon passage.
@@ -31,11 +32,6 @@
 - **Rôle des escadrilles** traduit : Bombardier, Chasseur lourd, Défense de point…
 - Factions **Habitant du Voile** et **Menace** ; postes « Gouverneur militaire » (Hégémonie) et « Directeur des Acquisitions Spéciales » (Tri-Tachyon) ; marchandises « Fusiliers » et « Volatils » ; planète désertique, sonde, structure abandonnée.
 - Merci à **almohad789** : la PR publique #152 a fourni les désignations, les rôles d'escadrille et plusieurs noms repris ici.
-
-### Outils (dépôt de développement)
-
-- Nouveaux contrôles : passages anglais restants, textes tronqués, surlignages orphelins, identifiants d'options, fichiers en remplacement comparés au jeu.
-- Porte QA bloquante (`tools/check_all.py`, lancée par `release.sh`) : tous ces contrôles sur tous les fichiers de règles ; détection des textes coupés en plein mot, des options réduites à « Continuer », des répliques entre guillemets simples et des textes coupés hors dialogues (descriptions, objets, vaisseaux…).
 
 ## [v2.1.0] - 2026-11-28
 
