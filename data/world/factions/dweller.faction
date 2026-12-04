@@ -1,0 +1,14 @@
+{
+	id:"dweller",
+	"displayName":"Habitant du Voile",
+	"displayNameWithArticle":"l'Habitant du Voile",
+	"displayNameLong":"Habitant du Voile",
+	"displayNameLongWithArticle":"l'Habitant du Voile",
+	"personNamePrefixAOrAn":"un",
+	"displayNameIsOrAre":"est",
+	"fleetTypeNames":{
+		"patrolSmall":"Manifestation Mineure",
+		"patrolMedium":"Manifestation Majeure",
+		"patrolLarge":"Manifestation Transcendante",
+	},
+}

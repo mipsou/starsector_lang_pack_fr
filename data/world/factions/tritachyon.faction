@@ -15,6 +15,7 @@
 			"patrolCommander":{"name":"Directeur de patrouille"},
 			"fleetCommander":{"name":"Directeur de flotte"},
 			"baseCommander":{"name":"Directeur de base"},
+			"intelligenceDirector":{"name":"Directeur des Acquisitions Spéciales"},
 		},
 	},
 	"fleetTypeNames":{
