@@ -46,6 +46,7 @@ I18N_COLS = {
     "description", "author",
     "primaryRoleStr", "speedStr", "trackingStr", "turnRateStr", "accuracyStr",
     "customPrimary", "customPrimaryHL", "customAncillary", "customAncillaryHL",
+    "role desc",
 }
 I18N_KEYS = {"id", "skinHullId"}
 # Clés composites : un id seul n'est pas unique (descriptions : guardian WEAPON/SHIP…).
@@ -62,6 +63,7 @@ I18N_SOURCE = {
     "market_conditions.csv": "data/campaign/market_conditions.csv",
     "commodities.csv": "data/campaign/commodities.csv",
     "industries.csv": "data/campaign/industries.csv",
+    "wing_data.csv": "data/hulls/wing_data.csv",
 }
 FACTION_TOP = {
     "id", "displayName", "displayNameWithArticle", "displayNameLong",

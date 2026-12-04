@@ -770,14 +770,14 @@ SD7StriDecryptAsk2appears2,DialogOptionSelected,$option == sd7s_triDecryptAsk2ap
 ""Il est vrai qu'il y a parfois des conflits - des 'négociations cinétiques', si vous voulez - qui mettent en suspens des entreprises rentables. Mais au bout du compte, tout le monde reconnaît que le marché est le moteur ultime de la prospérité, quelle que soit la rhétorique politique qu'on prétend embrasser.""
 
 ""Une fois la poussière retombée, Tri-Tachyon est toujours ouverte aux affaires."" $HeOrShe arbore un sourire commercial.","sd7s_triDecryptAsk2proceed:""Comme c'est inspirant. Parlons crédits.""",
-SD7StriDecryptAsk2proceed,DialogOptionSelected,$option == sd7s_triDecryptAsk2proceed,"SetTextHighlights ""20,000""
+SD7StriDecryptAsk2proceed,DialogOptionSelected,$option == sd7s_triDecryptAsk2proceed,"SetTextHighlights ""20 000""
 FireAll SD7StriDecryptFeeHubOpts","""Comme convenu, pour une commission d'intermédiaire de 20 000 crédits, je peux vous orienter vers quelqu'un qui s'occupera de tout.""",,
 SD7StriDecryptAsk2proceedB,DialogOptionSelected,"$option == sd7s_triDecryptAsk2proceed
-$sd7s_negotiatedCredits","SetTextHighlights ""16,000""
+$sd7s_negotiatedCredits","SetTextHighlights ""16 000""
 FireAll SD7StriDecryptFeeHubOpts","""Comme convenu"", soupire $heOrShe, ""j'accepterai une commission d'intermédiaire de 16 000 crédits, puis je vous orienterai vers quelqu'un qui s'occupera de tout.""",,
 SD7StriDecryptAsk2proceedC,DialogOptionSelected,"$option == sd7s_triDecryptAsk2proceed
 $sd7s_negotiatedCredits
-$sd7s_negotiatedCreditsAgain","SetTextHighlights ""12,000""
+$sd7s_negotiatedCreditsAgain","SetTextHighlights ""12 000""
 FireAll SD7StriDecryptFeeHubOpts","""Comme convenu"", soupire $heOrShe, ""j'accepterai une commission d'intermédiaire de 12 000 crédits, puis je vous orienterai vers quelqu'un qui s'occupera de tout.""",,
 SD7StriDecryptFeeHubPay10k,SD7StriDecryptFeeHubOpts,!$sd7s_negotiatedCredits,DoCanAffordCheck 20000 sd7s_triDecrypt10kAccept true,,"sd7s_triDecrypt10kAccept:""20 000 crédits. J'accepte.""",
 SD7StriDecryptFeeHubPay8k,SD7StriDecryptFeeHubOpts,"$sd7s_negotiatedCredits
@@ -789,11 +789,11 @@ SD7StriDecryptFeeHubB,SD7StriDecryptFeeHubOpts,"$player.metGargoyle
 !$sd7s_saidGargoyle",,,"sd7s_triDecryptGargoyle:""Je pourrais tout simplement apporter ça à Gargoyle. Vous savez, le hacker ?""",
 SD7StriDecryptFeeHubC,SD7StriDecryptFeeHubOpts,!$sd7s_saidAnotherFaction,,,"sd7s_triDecryptSell:""Je pourrais sans doute vendre ces fichiers à une autre faction et en tirer un joli profit.""",
 SD7StriDecryptFeeHubOut,SD7StriDecryptFeeHubOpts,,,,"sd7s_triDecryptDecline:""Je trouverai quelqu'un d'autre."" (refuser)",
-SD7StriDecrypt5kPropose,DialogOptionSelected,$option == sd7s_triDecrypt5kPropose,"SetTextHighlights ""16,000""
+SD7StriDecrypt5kPropose,DialogOptionSelected,$option == sd7s_triDecrypt5kPropose,"SetTextHighlights ""16 000""
 $said5k = true 0
 $sd7s_negotiatedCredits = true
 FireAll SD7StriDecryptFeeHubOpts","""16 000 crédits"", rétorque $heOrShe.",,
-SD7StriDecryptGargoyle8k,DialogOptionSelected,$option == sd7s_triDecryptGargoyle,"SetTextHighlights ""16,000""
+SD7StriDecryptGargoyle8k,DialogOptionSelected,$option == sd7s_triDecryptGargoyle,"SetTextHighlights ""16 000""
 $sd7s_saidGargoyle = true
 $sd7s_negotiatedCredits = true
 FireAll SD7StriDecryptFeeHubOpts","$HeOrShe se lèche $hisOrHer lèvres avec contrariété.
@@ -801,7 +801,7 @@ FireAll SD7StriDecryptFeeHubOpts","$HeOrShe se lèche $hisOrHer lèvres avec con
 ""16 000 crédits"", dit $heOrShe.",,
 SD7StriDecryptGargoyle6k,DialogOptionSelected,"$option == sd7s_triDecryptGargoyle
 $sd7s_negotiatedCredits
-!$sd7s_negotiatedCreditsAgain","SetTextHighlights ""12,000""
+!$sd7s_negotiatedCreditsAgain","SetTextHighlights ""12 000""
 $sd7s_saidGargoyle = true
 $sd7s_negotiatedCreditsAgain = true
 FireAll SD7StriDecryptFeeHubOpts","$HeOrShe se lèche $hisOrHer lèvres avec contrariété.
@@ -815,12 +815,12 @@ FireAll SD7StriDecryptFeeHubOpts","$HeOrShe se lèche $hisOrHer lèvres avec con
 SD7StriDecryptSell,DialogOptionSelected,$option == sd7s_triDecryptSell,"$sd7s_saidAnotherFaction = true
 $option = sd7s_triDecryptSell2 0
 FireBest DialogOptionSelected","""Vous croyez que c'est la première fois"", dit $heOrShe, ""qu'un spacien débarque avec un noyau de données plein de bruit en prétendant avoir des renseignements essentiels à vendre ?""",,
-SD7StriDecryptSell8k,DialogOptionSelected,$option == sd7s_triDecryptSell2,"SetTextHighlights ""16,000""
+SD7StriDecryptSell8k,DialogOptionSelected,$option == sd7s_triDecryptSell2,"SetTextHighlights ""16 000""
 $sd7s_negotiatedCredits = true
 FireAll SD7StriDecryptFeeHubOpts","""Mais parce que j'admire votre cran, je le ferai pour 16 000 crédits"", dit $heOrShe.",,
 SD7StriDecryptSell6k,DialogOptionSelected,"$option == sd7s_triDecryptSell2
 $sd7s_negotiatedCredits
-!$sd7s_negotiatedCreditsAgain","SetTextHighlights ""12,000""
+!$sd7s_negotiatedCreditsAgain","SetTextHighlights ""12 000""
 $sd7s_negotiatedCreditsAgain = true
 FireAll SD7StriDecryptFeeHubOpts","""Uniquement parce que j'admire votre sens affirmé de la négociation, je le ferai pour 12 000 crédits"", dit $heOrShe. ""Alors, c'est oui ou c'est non ?""",,
 SD7StriDecryptSellNo,DialogOptionSelected,"$option == sd7s_triDecryptSell2
@@ -1087,7 +1087,7 @@ $discussedSD7Sever = true
 $option = sd7s_raoDiscussFirst2 0
 FireBest DialogOptionSelected","Orcus Rao pose sa tablette et joint les mains.
 
-""Eh bien ?""",,
+""Qu'en est-il, de ces fichiers ?""",,
 SD7SraoDiscussFirst2a,DialogOptionSelected,"$option == sd7s_raoDiscussFirst2
 $global.andradaSonsFound == 0",,,"sd7s_raoDiscussFirst3a:""Que dois-je faire ?""",
 SD7SraoDiscussFirst2b,DialogOptionSelected,"$option == sd7s_raoDiscussFirst2
@@ -1139,7 +1139,7 @@ FireBest SetHegTitle
 FireAll SD7SraoFindHubOptsCheck
 FireAll SD7SraoFindHubOpts","Orcus Rao pose sa tablette et joint les mains.
 
-""Eh bien ?""",,
+""Qu'en est-il, de ces fichiers ?""",,
 SD7SraoFindHubOptsDoneCheck,SD7SraoFindHubOptsCheck,"!$sd7s_didAllAndradaTalk
 $sd7s_saidJason
 $sd7s_saidPericles
@@ -1366,7 +1366,7 @@ $global.sd7s_decryptViaSiyavongDirectly
 Call $global.sd7s_ref updateData
 $sd7s_stage == TALK_SIYAVONG",,,"sd7s_siyavongDecrypt1:""Je crois que vous pouvez m'aider à casser le chiffrement de certains fichiers.""",
 SD7SsiyavongDecrypt1noCom,DialogOptionSelected,"$option == sd7s_siyavongDecrypt1
-$player.fcm_faction != persean","SetTextHighlights ""bears a commission""
+$player.fcm_faction != persean","SetTextHighlights ""titulaire d'une commission""
 $player.sd7s_siyavongDeniedNoCom = true
 RemoveOption sd7s_siyavongDecrypt1","""Vraiment ?"" Il vous considère avec indulgence.
 
@@ -2115,7 +2115,7 @@ Il vous lance un regard lourd de sens.",,
 inesisLeoUseAgainst,DialogOptionSelected,$option == inesis_leoSelUseAgainst,"$saidLeoUseAgainst = true
 FireAll inesisLeoOpts","""Capitaine."" Il vous dévisage. ""Qu'est-ce qui vous fait croire que je veux me servir de quoi que ce soit contre qui que ce soit ?""","inesis_leoSelUseAgainst2a:""Vous travaillez pour Zunya Glamor-Rotanev, évidemment que vous vous servirez de n'importe quoi contre n'importe qui.""
 inesis_leoSelUseAgainst2b:""Alors rendez service à quelqu'un. Il y a des gens cyniques qui exploiteraient la moindre faiblesse ou erreur.""",
-inesis_leoSelUseAgainst2a,DialogOptionSelected,$option == inesis_leoSelUseAgainst2a,"Highlight ""50,000""","Son expression est indignée un instant. Puis il éclate de rire.
+inesis_leoSelUseAgainst2a,DialogOptionSelected,$option == inesis_leoSelUseAgainst2a,"Highlight ""50 000""","Son expression est indignée un instant. Puis il éclate de rire.
 
 ""C'est de bonne guerre, capitaine, c'est de bonne guerre.""
 
@@ -2124,14 +2124,14 @@ Il se tapote deux fois le menton, comme s'il réfléchissait.
 ""Je vous donne 50 000 crédits pour Leonidas. C'est à prendre ou à laisser.""","inesis_leoToRaoAccept:""Marché conclu.""
 inesis_leoToUseMore:""Je pense qu'un programme secret de lavage de cerveau assisté par IA vaut davantage. 100 000.""
 defaultBackConv:""Vous savez quoi, laissez tomber.""",
-inesis_leoSelUseAgainst2b,DialogOptionSelected,$option == inesis_leoSelUseAgainst2b,"Highlight ""50,000""","""Une pensée terrible"", dit-il, l'air grave, l'espace d'un instant seulement.
+inesis_leoSelUseAgainst2b,DialogOptionSelected,$option == inesis_leoSelUseAgainst2b,"Highlight ""50 000""","""Une pensée terrible"", dit-il, l'air grave, l'espace d'un instant seulement.
 
 Puis il éclate de rire.
 
 ""Je vous donne 50 000 crédits pour Leonidas. C'est à prendre ou à laisser.""","inesis_leoToRaoAccept:""Marché conclu.""
 inesis_leoToUseMore:""Je pense qu'un programme secret de lavage de cerveau assisté par IA vaut davantage. 100 000.""
 defaultBackConv:""Vous savez quoi, laissez tomber.""",
-inesisLeoToUseMore,DialogOptionSelected,$option == inesis_leoToUseMore,"Highlight ""50,000""
+inesisLeoToUseMore,DialogOptionSelected,$option == inesis_leoToUseMore,"Highlight ""50 000""
 RemoveOption inesis_leoToRaoMore","""Peut-être"", dit-il. Puis il vous regarde droit dans les yeux.
 
 ""Mais il est, comme vous dites, secret. La réputation est une chose curieuse dans l'ombre, et qu'avons-nous d'autre que vos spéculations et les miennes ?""
@@ -2160,7 +2160,7 @@ inesisLeoPay50k,DialogOptionSelected,$option == inesis_leoPay50k,,"Il hausse un 
 
 ""Vos crédits m'intéressent, mais je ne suis pas sûr de ce que vous demandez. Il va falloir m'expliquer : qu'entendez-vous par faire 'ce qui est juste' ?""","inesis_leoPay50k2:""Offrir à Leonidas le traitement dont il a besoin pour réussir à vivre dans le monde réel.""
 defaultBackConv:""Laissez tomber, je doute que ce soit une bonne idée.""",
-inesisLeoPay50k2,DialogOptionSelected,$option == inesis_leoPay50k2,"SetTextHighlights ""100,000"" ""waste""
+inesisLeoPay50k2,DialogOptionSelected,$option == inesis_leoPay50k2,"SetTextHighlights ""100 000"" ""gaspillage""
 DoCanAffordCheck 100000 inesis_leoPay100k false false","Inesis soupire, ferme les yeux, et vous voyez presque les calculs défiler derrière ses paupières.
 
 Ses yeux se rouvrent d'un coup.
@@ -2201,7 +2201,7 @@ FireAll inesisLeoOpts","""Je suis sûr que ça leur plairait. Très sacrificiel 
 Il fait un geste dédaigneux.
 
 ""Vous leur rendriez service. Je vous en prie ! Allez-y.""",,
-inesisLeoToRao,DialogOptionSelected,$option == inesis_leoToRao,"Highlight ""50,000""
+inesisLeoToRao,DialogOptionSelected,$option == inesis_leoToRao,"Highlight ""50 000""
 $option = inesis_leoToRaoOpts 0
 FireBest DialogOptionSelected","""Voilà qui est bien, capitaine ! Très bien"", dit-il, son sourire s'élargissant. ""Maintenant, nous négocions.""
 
@@ -2240,7 +2240,7 @@ Les dispositions sont prises.
 Une navette anonyme transporte une unité de cryosommeil banalisée jusqu'à Achaman Station. La télémétrie du discret traceur que vous aviez fait installer sur l'unité s'interrompt peu après que les agents de Faro Inesis en ont pris possession. Ils ont l'habitude de déplacer en secret des marchandises banalisées sans poser de questions.
 
 Ce n'est plus votre problème, et vous voilà plus riche de 50 000 crédits. Quant à Leonidas ? Vous n'aurez plus jamais à penser à lui.",,
-inesisLeoToRaoMore,DialogOptionSelected,$option == inesis_leoToRaoMore,"Highlight ""50,000""
+inesisLeoToRaoMore,DialogOptionSelected,$option == inesis_leoToRaoMore,"Highlight ""50 000""
 RemoveOption inesis_leoToRaoMore","""Peut-être"", dit-il. Puis il vous regarde droit dans les yeux.
 
 ""Mais peut-être que la question dont il est la réponse compte des prétendants bien plus viables, avec des soutiens bien plus influents.""
@@ -2551,13 +2551,13 @@ SD7SelyTacticalRep,DialogOptionSelected,$option == sd7s_elyTacticalRep,"FireBest
 FireBest SD7SelyTacticalReport2
 $didTacticalReport = true 7
 ","L'officier tactique acquiesce, et l'écran principal s'embrase de l'or et du rouge d'un plan d'assaut déjà préparé.",sd7s_elyHubReturn:Continuer,
-SD7SelyTacticalRepShipsA,SD7SelyTacticalReport1,$player.fleetPoints > 32,"SetTextHighlights ""Negligible damage"" bad","""D'après mes projections, notre $shipOrFleet pourrait rapidement submerger les défenses du rocher. Dégâts négligeables, aucune victime.""",,
-SD7SelyTacticalRepShipsB,SD7SelyTacticalReport1,,"SetTextHighlights ""minor damage"" bad","""J'estime des dégâts mineurs pour notre $shipOrFleet avant de submerger les défenses."" L'officier tactique soutient votre regard. ""Une victoire facile à moindre coût, $playerSirOrMadam.""",,
-SD7SelyTacticalRepShipsC,SD7SelyTacticalReport1,$player.fleetPoints < 16,"SetTextHighlights ""moderate damage"" bad","""Notre $shipOrFleet aurait du mal à venir à bout du dispositif anti-spatial du rocher. J'estime des dégâts modérés."" L'officier tactique soutient votre regard. ""Une victoire, mais elle aura un prix.""",,
+SD7SelyTacticalRepShipsA,SD7SelyTacticalReport1,$player.fleetPoints > 32,"SetTextHighlights ""Dégâts négligeables"" bad","""D'après mes projections, notre $shipOrFleet pourrait rapidement submerger les défenses du rocher. Dégâts négligeables, aucune victime.""",,
+SD7SelyTacticalRepShipsB,SD7SelyTacticalReport1,,"SetTextHighlights ""dégâts mineurs"" bad","""J'estime des dégâts mineurs pour notre $shipOrFleet avant de submerger les défenses."" L'officier tactique soutient votre regard. ""Une victoire facile à moindre coût, $playerSirOrMadam.""",,
+SD7SelyTacticalRepShipsC,SD7SelyTacticalReport1,$player.fleetPoints < 16,"SetTextHighlights ""dégâts modérés"" bad","""Notre $shipOrFleet aurait du mal à venir à bout du dispositif anti-spatial du rocher. J'estime des dégâts modérés."" L'officier tactique soutient votre regard. ""Une victoire, mais elle aura un prix.""",,
 SD7SelyTacticalRepMarinesA,SD7SelyTacticalReport2,,SetTextHighlights insufficient bad,"""Nous n'avons pas assez de fusiliers marins pour sécuriser la baie d'amarrage. Un entraînement à l'infiltration en micro-g et des armures sont absolument indispensables pour éviter les pertes. Même contre une base civile. Et celle-ci est... autre chose.""
 
 L'officier tactique affiche une expression stoïque. Travailler dans les limites imparties fait partie du métier, et réclamer davantage de ressources en espace profond ressemble un peu trop à une plainte ; cet officier ne vous mettrait pas en garde sans raison.",sd7s_elyHubReturn:Continuer,
-SD7SelyTacticalRepMarinesB,SD7SelyTacticalReport2,$player.marines > 12,"SetTextHighlights ""a dozen""","""Une fois le volume de navigation rapprochée dégagé, je recommande de déployer des fusiliers marins. Un groupe, une douzaine environ, pourrait sécuriser le hangar principal et l'entrée. Davantage serait idéal, mais..."" L'officier tactique ne termine pas sa phrase. Travailler dans les limites imparties fait partie du métier, et réclamer davantage de ressources en espace profond ressemble un peu trop à des jérémiades.",,
+SD7SelyTacticalRepMarinesB,SD7SelyTacticalReport2,$player.marines > 12,"SetTextHighlights ""une douzaine""","""Une fois le volume de navigation rapprochée dégagé, je recommande de déployer des fusiliers marins. Un groupe, une douzaine environ, pourrait sécuriser le hangar principal et l'entrée. Davantage serait idéal, mais..."" L'officier tactique ne termine pas sa phrase. Travailler dans les limites imparties fait partie du métier, et réclamer davantage de ressources en espace profond ressemble un peu trop à des jérémiades.",,
 SD7SelyTacticalRepMarinesC,SD7SelyTacticalReport2,$player.marines > 47 score:2,"SetTextHighlights ""48""","""Une fois le volume de navigation rapprochée dégagé, je recommande de déployer une section de fusiliers marins, 48 combinaisons. Un groupe pour sécuriser le hangar principal et l'entrée, d'autres pour sécuriser et forcer les accès secondaires, un dernier en réserve. Infiltration de choc et enveloppement.""",,
 SD7SelyTacticalRepB,DialogOptionSelected,$option == sd7s_elyTacticalRepB,"$didTacticalReport2 = true 0
 FireAll SD7SelyTacticalRecs","L'officier tactique se tient bien droit pour faire son rapport.
@@ -2576,7 +2576,7 @@ $player.fleetPoints > 30","$didTacticalReport3 = true 0
 FireAll SD7SelyHubOpts","""Oui, $playerSirOrMadam."" L'officier tactique ne sourit pas, mais on sent une certaine fierté dans sa réponse. ""Nous pouvons le faire sur votre ordre.""",,
 SD7SelyTacticalRepFleetB,DialogOptionSelected,"$option == sd7s_elyTacticalRepFleet
 $player.fleetPoints < 31","$didTacticalReport3 = true 0
-SetTextHighlights ""25%""
+SetTextHighlights ""25 %""
 FireAll SD7SelyHubOpts","L'officier tactique réfléchit un instant.
 
 ""Une puissance de flotte supérieure de 25 % garantirait la victoire sans pertes. Un destroyer non civil de plus ou deux frégates feraient l'affaire.""",,
@@ -4035,7 +4035,7 @@ $wonFavorDueToMurder","$option = sd7s_qarasKOsuccess1 0
 FireBest DialogOptionSelected","Il lève une main, l'image même de la grâce.
 
 ""Je vais vous aider. Par admiration pour votre acte audacieux.""",,
-SD7SqarasKObribeOffer10,DialogOptionSelected,$option == sd7s_qarasKObribeOffer10,"SetTextHighlights ""15,000""
+SD7SqarasKObribeOffer10,DialogOptionSelected,$option == sd7s_qarasKObribeOffer10,"SetTextHighlights ""15 000""
 $offered10forJason = true
 FireAll SD7SqarasKOhub1opts","Il se penche vers vous.
 
@@ -4045,7 +4045,7 @@ L'ombre d'un sourire s'allume un instant.
 
 ""15 000 crédits, en revanche, témoigneraient de votre engagement envers ma réponse minutieuse et réfléchie.""",,
 SD7SqarasKObribeOffer10heg,DialogOptionSelected,"$option == sd7s_qarasKObribeOffer10
-$player.fcm_faction == hegemony","SetTextHighlights ""15,000""
+$player.fcm_faction == hegemony","SetTextHighlights ""15 000""
 $offered10forJason = true
 FireAll SD7SqarasKOhub1opts","Il se penche vers vous.
 
@@ -4055,7 +4055,7 @@ L'ombre d'un sourire s'allume un instant.
 
 ""15 000 crédits, en revanche, témoigneraient de votre engagement envers ma réponse minutieuse et réfléchie. Je suis sûr que l'Hégémonie peut se le permettre.""",,
 SD7SqarasKObribeOffer10pl,DialogOptionSelected,"$option == sd7s_qarasKObribeOffer10
-$player.fcm_faction == persean","SetTextHighlights ""15,000""
+$player.fcm_faction == persean","SetTextHighlights ""15 000""
 $offered10forJason = true
 FireAll SD7SqarasKOhub1opts","Il se penche vers vous.
 
@@ -4404,7 +4404,7 @@ Un spacien ?
 
 Non. Un autre monde, un autre système. Un 'Askie' - un Askonien - à en juger par l'accent.","sd7s_qarasBarGoon5:Alors, qui est son patron ?",
 SD7SqarasBarGoon5,DialogOptionSelected,$option == sd7s_qarasBarGoon5,"AddTextSmall ""Vous avez découvert où se trouve le chef de gang engagé pour vous intimider ou vous tuer"" highlight
-SetTextHighlights ""get permission""
+SetTextHighlights ""obtenir la permission""
 SetTooltip sd7s_qarasBarGoon5a ""S'il est malin, il disparaîtra. S'il est bête, il retournera auprès de son gang et ils le feront disparaître.""
 SetTooltip sd7s_qarasBarGoon5b ""Ce serait un acte de clémence - il n'est pas mauvais, juste un sbire. Il sera tué pour ce qu'il a révélé s'il retourne sur Qaras.""
 SetTooltip sd7s_qarasBarGoon5c ""Montrer ce qui arrive à quiconque ose sortir une arme contre vous.""
@@ -4543,7 +4543,7 @@ $saidGotLeadAlready = true
 FireAll SD7SqarasPostBarJoveOffers","""Vous croyez que ce gang de couloir savait ce qu'il demandait ?"" $HeOrShe se penche tout près, une lueur féroce grandissant dans son regard. ""Ce sont des péquenauds. Des gros bras pour malmener les civils. De la chair à abattoir.""
 
 ""Je vous offre un cadeau étincelant. Ne me repoussez plus.""",,
-SD7SqarasPostBarJoveOfferCsel,DialogOptionSelected,$option == sd7s_qarasPostBarJoveOfferCsel,"SetTextHighlights ""15,000""
+SD7SqarasPostBarJoveOfferCsel,DialogOptionSelected,$option == sd7s_qarasPostBarJoveOfferCsel,"SetTextHighlights ""15 000""
 FireAll SD7SqarasPBarJoveOffCheck","""Ennuyeux. Mais j'ai le devoir de faire du profit."" $HeOrShe soupire. ""Disons 15 000.""","sd7s_qarasPostBarJoveOfferCselA:Transférer 15 000 crédits
 sd7s_qarasPostBarJoveOfferCselB:""Coupons la poire en deux. 12 500 crédits.""
 sd7s_qarasPostBarJoveOfferCselC:""Discutons d'autres solutions.""",
@@ -4899,7 +4899,7 @@ SD7SqarasVisitGangMarines,SD7SqarasVisitGangCheck,$player.marines > 11,ShowImage
 
 Ils sont plus légèrement armés et blindés qu'ils ne le seraient pour un assaut complet, mais ils disposent de bien assez de puissance de feu pour affronter n'importe quel petit gang de Qaras.",,
 SD7SqarasVisitGangNeedPerm,SD7SqarasVisitGangCheck,!$global.sd7s_qarasGotGangVisitPermission,"SetTextHighlightColors bad
-SetTextHighlights ""military raid""
+SetTextHighlights ""raid militaire""
 SetEnabled sd7s_qarasVisitGangStart2 false
 SetTooltip sd7s_qarasVisitGangStart2 ""Impossible de mener une opération limitée sans autorisation locale.""
 SetTooltipHighlights sd7s_qarasVisitGangStart2 ""local permission""","Vous n'avez reçu d'aucune figure influente de Qaras la permission de mener une opération. En tant que force extérieure s'imposant sur leur territoire, aussi chaotique soit-il, vous risquez fort de déclencher l'alliance défensive des divers gangs, équipes, corporations et mercenaires qui protègent Qaras des étrangers.
@@ -8096,7 +8096,7 @@ SD7SblancPMnarc2,DialogOptionSelected,$option == sd7s_blancNarcPM2,,"""Ah ?"" Sa
 
 ""Nous employons de nombreux contractuels, capitaine, et leur travail est - comme vous le savez sûrement - une affaire privée entre Mbaye-Gogol et nos hôtes.""","sd7s_blancNarcCheck:""Cela corrobore un rapport troublant en ma possession concernant Perseus Saturnian.""",
 SD7SblancNarcSO,DialogOptionSelected,$option == sd7s_blancNarcSO,$player.sd7s_gotNomiosSOstoryConfronted = true,"""Ah ?"" Il hausse à peine un sourcil.","sd7s_blancNarcSO2:""J'ai la confirmation que le docteur Cydonia a tenté une opération sur Perseus Saturnian.""", 
-SD7SblancNarcSO2,DialogOptionSelected,$option == sd7s_blancNarcSO2,,"Il cligne des yeux, une fois.","sd7s_blancNarcCheck:""Et elle a échoué. Perseus a été envoyé au ""biotraitement"". Ses organes ont été revendus.""",
+SD7SblancNarcSO2,DialogOptionSelected,$option == sd7s_blancNarcSO2,,"Il cligne des yeux, une fois.","sd7s_blancNarcCheck:""Et elle a échoué. Perseus a été envoyé au 'biotraitement'. Ses organes ont été revendus.""",
 SD7SblancNarcCheckB,DialogOptionSelected,"$option == sd7s_blancNarcCheck
 $didOneNarc","$option = sd7s_blancNarcSuccess 0
 FireBest DialogOptionSelected","Blanc pousse un long, très long soupir.",,
@@ -8530,7 +8530,7 @@ FireAll SD7SnomiosSOaskPerOpts","""Ce qui lui est 'arrivé', hein. Laissez-moi d
 $HeOrShe croise les bras sur $hisOrHer poitrine.
 
 ""Ouais, on a ça de temps en temps. Pas mon rayon.""",,
-SD7SnomiosSOaskBribeAgain,DialogOptionSelected,$option == nomios_SOaskBribeAgain,"SetTextHighlights ""5,000""
+SD7SnomiosSOaskBribeAgain,DialogOptionSelected,$option == nomios_SOaskBribeAgain,"SetTextHighlights ""5 000""
 FireAll SD7SnomiosSOaskPerOpts","""Un pot-de-vin, ouais"", dit $heOrShe sans la moindre honte. ""5 000 crédits, ça m'irait très bien.""",,
 SD7SnomiosSOaskPerOptA,SD7SnomiosSOaskPerOpts,!$saidPerseusNotFriend,,,"sd7s_nomiosSOaskPerAsel:""Ce n'était pas vraiment un ami...""",
 SD7SnomiosSOaskPerOptC,SD7SnomiosSOaskPerOpts,!$sd7s_saidPrivacy,,,"sd7s_nomiosSOaskPerCsel:""À quoi bon la vie privée pour les morts ?""",
@@ -8564,7 +8564,7 @@ $HeOrShe toussote, puis prend un air sérieux.
 
 ""Il y a la dignité et tout ça, dont M. Blanc aime parler. Mais c'est surtout une affaire de vivants qui restent derrière, pas vrai ? Sinon il y aurait personne pour se soucier de ceux qui sont morts. Donc vu comme ça, faut peser les besoins de qui on sert et"", $heOrShe fait un clin d'œil, ""ce que ça vaut.""",,
 SD7SnomiosSOaskPerDsel,DialogOptionSelected,$option == sd7s_nomiosSOaskPerDsel,"$sd7s_askedForBribe = true
-SetTextHighlights ""5,000""
+SetTextHighlights ""5 000""
 FireAll SD7SnomiosSOaskPerOpts","""Ouaip"", dit $heOrShe.
 
 ""Je peux pas vous promettre la lune et les étoiles en prime, mais j'ai quelques accès. Peut-être que je peux répondre à quelques questions, peut-être que je peux vous mettre sur la bonne piste. Un joli 5 000 crédits tout rond me ferait plaisir, merci bien.""
@@ -8664,7 +8664,7 @@ $gotMad = true","""Je crois pas, non"", rétorque $heOrShe sèchement.
 
 ""Bon, si vous avez une vraie affaire, alors on peut discuter. Sinon, allez donc brûler vos tuyères loin d'ici, et vite, reçu ?""","sd7s_nomiosSOapology:""Je m'excuse de ma franchise. C'est un sujet... délicat.""
 sd7s_nomiosSOback:""Je vais y réfléchir."" (retour)",
-SD7SnomiosSOapology,DialogOptionSelected,$option == sd7s_nomiosSOapology,"SetTextHighlights ""5,000""
+SD7SnomiosSOapology,DialogOptionSelected,$option == sd7s_nomiosSOapology,"SetTextHighlights ""5 000""
 $option = sd7s_nomiosSOapologyCheck 0
 FireBest DialogOptionSelected","""Ah ouais ?"" $HeOrShe croise les bras sur $hisOrHer poitrine. ""Le pardon, ça coûte cher. Je vois 5 000 raisons pour lesquelles vous devriez aller brûler vos tuyères ailleurs.""",,
 SD7SnomiosSOapologyYes,DialogOptionSelected,"$option == sd7s_nomiosSOapologyCheck
@@ -8731,7 +8731,7 @@ FireBest DialogOptionSelected","Le capitaine indépendant encaisse votre rebuffa
 
 Il prend appui sur le comptoir pour se mettre debout. ""J'ai un quart de sommeil à rattraper. Bonne chance avec le, euh, vous l'avez pas dit, je crois. Bonne chance quand même.""",,
 SD7SaskNomiosBarCyd4,DialogOptionSelected,$option == sd7s_askNomiosBarCyd4,,"Vous avez une conversation charmante mais peu instructive avec le capitaine indépendant qui, à défaut d'autre chose, est reconnaissant d'avoir une compagnie un peu plus bavarde avant de regagner son vaisseau pour rattraper un quart de sommeil.",backToBar:Retourner au bar,
-SD7SaskNomiosBarKnowCyd,DialogOptionSelected,$option == sd7s_askNomiosBarKnowCyd,"#AddTextSmall ""Find Doctor Cydonia at Kanta's Den in the Magec system"" highlight","""Cydonia."" Il se cale dans son siège. ""Ouais, j'ai entendu parler de lui.""
+SD7SaskNomiosBarKnowCyd,DialogOptionSelected,$option == sd7s_askNomiosBarKnowCyd,"#AddTextSmall ""Trouver le docteur Cydonia au Repaire de Kanta, dans le système Magec"" highlight","""Cydonia."" Il se cale dans son siège. ""Ouais, j'ai entendu parler de lui.""
 
 ""C'est le nouveau... je sais pas trop comment appeler ça, en fait... de la Seigneure de guerre Kanta. Cydonia parle à sa place quand elle tient sa cour, comme elle le fait.""
 
@@ -10475,7 +10475,7 @@ FireBest DialogOptionSelected","Vous quittez le bar sous l'escorte de vos gardes
 
 Les couloirs sont calmes. Néanmoins, une escouade de la MuniSec se joint à votre groupe, moins par crainte d'une émeute que par le désir de l'agent de section local de gagner votre estime.",,
 SDSEbarIntroLeave2,DialogOptionSelected,$option == sdse_barIntroLeave2,,,sdse_barIntroPonder:Continuer,
-SDSEbarIntroPonder,DialogOptionSelected,$option == sdse_barIntroPonder,"SetTextHighlights ""bounty hunters"" ""assassins""
+SDSEbarIntroPonder,DialogOptionSelected,$option == sdse_barIntroPonder,"SetTextHighlights ""chasseurs de primes"" ""assassins""
 FireAll SDSEintroMacCheckCaden
 $market.sdse_didBarIntroHere = true 
 $global.sdse_didBarIntro = true
@@ -10641,7 +10641,7 @@ $player.ethosOrder++
 SetTooltip sdse_introMacarioSDchooseAchilles ""Engagez-vous à faire d'Achilles le prochain Exécuteur Suprême.""
 SetTooltip sdse_introMacarioSDchooseHector ""Engagez-vous à faire d'Hector le prochain Exécuteur Suprême.""
 #SetTooltip sdse_introMacarioSDchooseSelf ""Those clones are bloodless copies of a great man. They have not proven themselves through glory, ambition, and battle as you have.""
-Highlight ""true heir""","Macario est un manipulateur sans foi qui ne croit en rien d'autre qu'en son propre pouvoir de jouer avec la vie de son entourage. Il provoquera encore plus de chaos et de morts avant la fin, à moins que quelqu'un ne parvienne à prendre véritablement en main le Diktat Sindrien.
+Highlight ""véritable héritier""","Macario est un manipulateur sans foi qui ne croit en rien d'autre qu'en son propre pouvoir de jouer avec la vie de son entourage. Il provoquera encore plus de chaos et de morts avant la fin, à moins que quelqu'un ne parvienne à prendre véritablement en main le Diktat Sindrien.
 
 Pas une marionnette - un dirigeant.
 
@@ -11065,7 +11065,7 @@ SDSEtalkArroyoOptRep2a,DialogOptionSelected,$option == sdse_talkArroyoOptRep2a,"
 FireBest DialogOptionSelected","""Non, vous ne pouvez pas"", dit-il. ""C'est pour ça que vous êtes ici.""",,
 SDSEtalkArroyoOptRep2b,DialogOptionSelected,$option == sdse_talkArroyoOptRep2b,"$option = sdse_talkArroyoOptRep2e 0
 FireBest DialogOptionSelected","""Pas sur le long terme"", dit-il.",,
-SDSEtalkArroyoOptRep2e,DialogOptionSelected,$option == sdse_talkArroyoOptRep2e,"Highlight ""50,000""
+SDSEtalkArroyoOptRep2e,DialogOptionSelected,$option == sdse_talkArroyoOptRep2e,"Highlight ""50 000""
 DoCanAffordCheck 50000 sdse_talkArroyoOptRep3accept true","""Avec la moitié des chasseurs de primes décérébrés du Secteur qui cherchent à tuer le terroriste numéro un sur la liste de Macario, et l'autre moitié qui vous soupçonne simplement de tuer des bébés ?""
 
 ""Vous devez vous reprendre en main. Rétablissez votre réputation, rassemblez des alliés, et seulement là vous pourrez envisager de riposter. J'ai un contact dans une agence de relations publiques qui peut arranger tout ça pour 50 000 crédits.""","sdse_talkArroyoOptRep3accept:Accepter
@@ -11290,7 +11290,7 @@ Il esquisse un petit haussement d'épaules.
 
 ""Si nous devions aller de l'avant, il serait prudent de constituer une initiative parallèle, menée sous la forme d'une société-écran discrète. Je pourrais arranger les choses moi-même avec des fonds séparés des comptes habituels...""","inesisSDSE_alignOptAchilles3:""Vous me demandez un pot-de-vin pour soutenir Achilles en secret ?""
 inesisSDSE_alignOptRebels3b:""Ça a l'air compliqué. Il y a peut-être une autre approche...""",
-InesisSDSEalignOptAchillesSel3,DialogOptionSelected,$option == inesisSDSE_alignOptAchilles3,"SetTextHighlights ""120,000""
+InesisSDSEalignOptAchillesSel3,DialogOptionSelected,$option == inesisSDSE_alignOptAchilles3,"SetTextHighlights ""120 000""
 DoCanAffordCheck 120000 inesisSDSE_alignOptAchillesAccept true","""Ce mot comporte certaines implications moralisatrices qui ne s'appliquent pas à un arrangement entre agents libres"", dit-il gaiement.
 
 ""Mais quel que soit le mot, 120 000 crédits me permettraient de lancer une 'initiative indépendante' presque immédiatement.""
@@ -11417,7 +11417,7 @@ Il vous gratifie d'un sourire.
 
 ""Si nous allons de l'avant, il serait prudent de constituer une initiative parallèle, une société-écran discrète, afin que je puisse arranger certaines choses personnellement. Il me faudrait une réserve de fonds de roulement séparée des comptes habituels, bien entendu...""","inesisSDSE_alignOptJustMacBribe:""Vous me demandez un pot-de-vin pour écarter Macario en secret ?""
 inesisSDSE_alignOptRebels3b:""Ça a l'air compliqué. Il y a peut-être une autre approche...""","#inesisSDSE_alignOptJustMac3:""Good. So what are we going to do about him?"""
-inesisSDSEalignOptJustMacBribe,DialogOptionSelected,$option == inesisSDSE_alignOptJustMacBribe,"SetTextHighlights ""100,000""
+inesisSDSEalignOptJustMacBribe,DialogOptionSelected,$option == inesisSDSE_alignOptJustMacBribe,"SetTextHighlights ""100 000""
 DoCanAffordCheck 100000 inesisSDSE_alignOptAchillesAccept true","""Ce mot comporte certaines implications moralisatrices qui ne s'appliquent pas à un arrangement entre deux agents libres"", dit-il gaiement.
 
 ""Mais quel que soit le mot que vous employez, 100 000 crédits me permettraient de lancer une 'initiative indépendante' presque immédiatement.""
@@ -11438,7 +11438,7 @@ Son demi-sourire reste inchangé.
 ""Nous pouvons commencer par lui rendre la tâche plus difficile - et plus coûteuse, plus frustrante.""
 
 Il ferme les yeux un instant, puis les rouvre. Est-ce une lueur entrepreneuriale ? Possible. Ou peut-être une augmentation de superposition visuelle projetée sur la rétine.",inesisSDSE_alignOptJustMac4:Continuer,
-InesisSDSEalignJustMac4,DialogOptionSelected,$option == inesisSDSE_alignOptJustMac4,"SetTextHighlights ""comms relay""
+InesisSDSEalignJustMac4,DialogOptionSelected,$option == inesisSDSE_alignOptJustMac4,"SetTextHighlights ""relais de comms""
 AddTextSmall ""Paquet logiciel reçu de Faro Inesis"" highlight","""Une attaque logicielle. Par le système d'hypercomms.""
 
 Sans lever le petit doigt, Inesis fait apparaître une image dans votre espace de comms partagé : un schéma du système Askonia. L'image zoome sur une entité mise en surbrillance - le relais de comms.
@@ -11507,7 +11507,7 @@ SDSEinesisMacarioOutroStart,DialogOptionSelected,$option == sdse_inesisMacarioOu
 FireBest DialogOptionSelected","""J'ai deux points à passer en revue, cela ne prendra qu'un instant.""",,
 SDSEinesisMacarioOutroNoPR,DialogOptionSelected,"$option == sdse_inesisMacarioOutroStart
 $global.sdse_hiredPRfirmToFixRep",,"""J'ai un point à passer en revue, cela ne prendra qu'un instant.""","sdse_inesisMacarioOutWarn1:""Oui ?""",
-SDSEinesisMacarioPRoffer,DialogOptionSelected,$option == sdse_inesisMacarioPRoffer,"SetTextHighlights ""60,000""
+SDSEinesisMacarioPRoffer,DialogOptionSelected,$option == sdse_inesisMacarioPRoffer,"SetTextHighlights ""60 000""
 DoCanAffordCheck 60000 sdse_inesisMacarioPRofferAccept true","""Le premier : vous avez un problème de relations publiques. M. Macario a fait du sale travail... et je serais ravi de mandater, en votre nom, une agence spécialisée précisément dans ce genre de réhabilitation de réputation.""
 
 ""60 000 crédits et ils répareront les dégâts. Enfin, la plupart, et nous ne pouvons le garantir qu'en dehors du Diktat Sindrien. Je m'occuperai des détails - ma commission est comprise dans le prix. Qu'en dites-vous ?""","sdse_inesisMacarioPRofferAccept:""J'accepte."" (transférer les crédits)
@@ -11729,7 +11729,7 @@ Son demi-sourire reste inchangé.
 ""Nous pouvons commencer par lui rendre la tâche plus difficile - plus coûteuse, plus frustrante. Il sera... rendu incompétent.""
 
 Inesis ferme les yeux un instant, puis les rouvre. Est-ce une lueur entrepreneuriale ? Possible. Ou peut-être une augmentation de superposition visuelle projetée sur la rétine.","sdr_inesisLateHelpJustMac2:""Et comment comptez-vous vous y prendre ?""",
-SDRinesisLateHelpJustMac2,DialogOptionSelected,$option == sdr_inesisLateHelpJustMac2,"SetTextHighlights ""comms relay""
+SDRinesisLateHelpJustMac2,DialogOptionSelected,$option == sdr_inesisLateHelpJustMac2,"SetTextHighlights ""relais de comms""
 AddTextSmall ""Paquet logiciel reçu de Faro Inesis"" highlight
 $global.sdse_gotInesisSupportForAntiMacario = true
 $global.sdse_gotInesisHelp = true
@@ -12088,7 +12088,7 @@ $player.fcm_faction == persean",,"""Étant donné que vous détenez une commissi
 SDSEtalkSiyavongWantSelC2notPL,DialogOptionSelected,$option == sdse_talkSiyavongWantSelC2,,"""Consacrer des ressources de la Ligue à quelque... croisade morale sortirait de nos attributions."" Il lève les yeux. ""À moins que cela ne devienne nécessaire à la défense des intérêts de la Ligue, bien entendu.""","sdse_talkToSiyavongAskWhatWantDo:""Je comprends. Qu'attendez-vous de moi ?""",
 SDSEtalkSiyavongWantSelC2PL,DialogOptionSelected,"$option == sdse_talkSiyavongWantSelC2
 $player.fcm_faction == persean",,"""Puisque vous détenez une commission de la Ligue Persane, je vous apporterai bien entendu toute l'assistance possible."" Son regard croise le vôtre à travers la liaison. ""Et je vous demanderai d'accomplir un acte patriotique. Il ne s'agit ni d'un échange ni d'un ordre. Considérez cela comme un appel à... un sens du devoir et de la mission.""","sdse_talkToSiyavongAskWhatWantDo:""Je comprends. Que voulez-vous que je fasse ?""",
-SDSEtalkSiyavongWantSelD,DialogOptionSelected,$option == sdse_talkSiyavongWantSelD,"SetTextHighlights ""Pledge your support""
+SDSEtalkSiyavongWantSelD,DialogOptionSelected,$option == sdse_talkSiyavongWantSelD,"SetTextHighlights ""Engagez-vous à soutenir sa cause""
 AdjustRepActivePerson 2","Il incline profondément la tête, presque une révérence.
 
 ""Bien entendu, $titlePL"", dit-il, ""je salue votre enthousiasme. Et j'ai, en fait, prévu la meilleure façon de tirer parti de votre... implication.""
@@ -12097,7 +12097,7 @@ Ce demi-sourire réapparaît.
 
 ""Il va sans doute de soi que vous devriez d'abord vous rendre auprès d'Achilles Andrada. Sur Yesod, une fois de plus. Engagez-vous à soutenir sa cause. Publiquement.""","sdse_talkSiyavongOurPlan2:""Je peux faire ça.""",
 SDSEtalkSiyavongWantSelDr,DialogOptionSelected,"$option == sdse_talkSiyavongWantSelD
-$global.sdse_reynardDoneFirstTalk","SetTextHighlights ""Pledge your support""
+$global.sdse_reynardDoneFirstTalk","SetTextHighlights ""Engagez-vous à soutenir sa cause""
 AdjustRepActivePerson 2","Il incline profondément la tête, presque une révérence.
 
 ""Bien entendu, $titlePL"", dit-il, ""je salue votre enthousiasme. Et j'ai, en fait, prévu la meilleure façon de tirer parti de votre... implication.""
@@ -12308,7 +12308,7 @@ SDSEtalkSiyavongOurPlan3checkB,DialogOptionSelected,"$option == sdse_talkSiyavon
 !$sd7s_gaveStartSupplies
 !$global.sdse_reynardDoneFirstTalk
 $player.fcm_faction == persean",,"""Mais avant de poursuivre,"" dit-il, ""il y a une petite question...""","sdse_siyavongSupplyGive:""Oui ?""",
-SDSEsiyavongSupplyGive2,DialogOptionSelected,$option == sdse_siyavongSupplyGive,"#AddTextSmall ""You have been given fuel and supplies in a storage bay on $entity.name"" highlight
+SDSEsiyavongSupplyGive2,DialogOptionSelected,$option == sdse_siyavongSupplyGive,"#AddTextSmall ""Du carburant et des fournitures vous ont été remis dans une baie de stockage sur $entity.name"" highlight
 MarketCMD giveStorage
 MarketCMD addCommodityToStorage supplies 200 TRUE
 MarketCMD addCommodityToStorage fuel 400 TRUE
@@ -12569,7 +12569,7 @@ $sdse_toldHorusToMakeOwnDecision = true","Aussitôt, sa mâchoire se crispe de c
 Mais au bout d'un moment, il expire, semblant admettre le bien-fondé de votre critique.
 
 ""Vous avez raison"", dit-il, les yeux fermés, ""$titlePL. C'est mon fardeau et mon devoir de diriger.""",sdse_horusTalkBackHegemony:Continuer,
-SDSEhorusTalkA3,DialogOptionSelected,$option == sdse_horusTalkBackHegemony,"#AddTextSmall ""Convinced Horus Yaribay to back the Hegemony"" highlight
+SDSEhorusTalkA3,DialogOptionSelected,$option == sdse_horusTalkBackHegemony,"#AddTextSmall ""Horus Yaribay convaincu de soutenir l'Hégémonie"" highlight
 $player.sdr_knowsAboutHegIntervention = true
 $global.sdr_horusBacksHegemony = true
 $global.sdse_horusPickedSide = true","Il prend une profonde inspiration.
@@ -12917,7 +12917,7 @@ SDSEtalkToFortunaTTcaseA,DialogOptionSelected,"$option == sdse_talkToFortunaTT
 PersonCMD isContact arroyo
 #!$global.sdr_arroyoAssistAchilles","AddCredits 50000
 $global.sdr_fortunaAskedForTThelp = true
-SetTextHighlights ""a notable contact""
+SetTextHighlights ""un contact notable""
 $option = sdse_talkToFortunaTTopts 0
 FireBest DialogOptionSelected","""Peut-être"", dit-elle en tapotant sa TriPad, ""quelques crédits pourraient-ils encourager un contact notable chez Tri-Tachyon à honorer des contrats pour nous plutôt que pour Hector ?""
 
@@ -12925,7 +12925,7 @@ FireBest DialogOptionSelected","""Peut-être"", dit-elle en tapotant sa TriPad, 
 SDSEtalkToFortunaTTcaseB,DialogOptionSelected,"$option == sdse_talkToFortunaTT
 PersonCMD isContact faro_inesis
 #!$global.sdse_gotInesisSupportForAchilles","$global.sdr_fortunaAskedForTThelp = true
-SetTextHighlights ""a notable contact""
+SetTextHighlights ""un contact notable""
 AddCredits 50000
 $option = sdse_talkToFortunaTTopts 0
 FireBest DialogOptionSelected
@@ -13028,7 +13028,7 @@ MarketCMD giveStorage
 MarketCMD addCommodityToStorage supplies 200 TRUE
 MarketCMD addCommodityToStorage fuel 400 TRUE
 $sdse_gaveStartSupplies = true
-#AddTextSmall ""You have been given fuel and supplies in a storage bay on $entity.name"" highlight","""En échange de vos services et de votre loyauté, je vous fournirai des crédits - et j'ai fait en sorte que ma Gens vous confie un entrepôt local contenant des fournitures et du carburant.""
+#AddTextSmall ""Du carburant et des fournitures vous ont été remis dans une baie de stockage sur $entity.name"" highlight","""En échange de vos services et de votre loyauté, je vous fournirai des crédits - et j'ai fait en sorte que ma Gens vous confie un entrepôt local contenant des fournitures et du carburant.""
 
 ""Je suppose que vous saurez en faire bon usage pour notre cause commune."" ","sdse_talkToFortunaOut:""Je pense pouvoir faire ça, oui.""",
 SDSEtalkToFortunaReward1merc,DialogOptionSelected,"$option == sdse_talkToFortunaReward1
@@ -13037,7 +13037,7 @@ MarketCMD giveStorage
 MarketCMD addCommodityToStorage supplies 160 TRUE
 MarketCMD addCommodityToStorage fuel 320 TRUE
 $sdse_gaveStartSupplies = true
-#AddTextSmall ""You have been given fuel and supplies in a storage bay on $entity.name"" highlight","""Vous êtes ici pour les crédits. C'est l'accord que nous avons conclu, après tout. Je vous fournirai donc des crédits pour vos services et votre loyauté.""
+#AddTextSmall ""Du carburant et des fournitures vous ont été remis dans une baie de stockage sur $entity.name"" highlight","""Vous êtes ici pour les crédits. C'est l'accord que nous avons conclu, après tout. Je vous fournirai donc des crédits pour vos services et votre loyauté.""
 
 ""Ma Gens veillera aussi à ce qu'un entrepôt local contenant des fournitures et du carburant vous soit confié. Je suppose que vous saurez en faire bon usage."" ","sdse_talkToFortunaOut:""Je pense pouvoir faire ça, oui.""",
 SDSEtalkToFortunaOut,DialogOptionSelected,$option == sdse_talkToFortunaOut,$sdr_katoHorusRequestWait  = true 0,"""Nous nous reverrons bientôt. Sur Yesod.""
@@ -13213,7 +13213,7 @@ FireBest DialogOptionSelected","""Tri-Tachyon soutient la Mutinerie Sindrienne, 
 Rao hausse les épaules.",,
 SDSEtalkToRaoAskWhoElse4b,DialogOptionSelected,"$option == sdse_talkToRaoAskWhoElse4
 !$global.metArroyo","$player.sdr_knowsAboutTTIntervention = true
-Highlight ""Galatia Academy""
+Highlight ""Académie de Galatia""
 $option = sdse_talkToRaoAskWhoElse5 0
 FireBest DialogOptionSelected","""Tri-Tachyon soutient la Mutinerie Sindrienne, mais pour eux, la loyauté a toujours été négociable. Notre ami le Prévôt Baird a un contact compromis parmi leurs cadres dirigeants, un certain Arroyo. Mais ce n'est pas un combattant.""
 
@@ -13462,7 +13462,7 @@ $faction.id != diktat
 $market.id != ragnar_complex
 !$market.achillesJustDeclared 
 !$market.hectorJustDeclared
-!$player.recentlyTalkedToRao","Highlight ""message for you""","Tandis que votre $shipOrFleet échange des signaux avec le contrôle du trafic local, votre officier des communications sollicite votre attention. ""$PlayerSirOrMadam, il y a un message pour vous. Il était stocké sur le réseau comm jusqu'à ce que notre code de transpondeur soit enregistré auprès des autorités locales.""","sdr_raoMessage2:""Transférez-le sur ma TriPad.""",
+!$player.recentlyTalkedToRao","Highlight ""un message pour vous""","Tandis que votre $shipOrFleet échange des signaux avec le contrôle du trafic local, votre officier des communications sollicite votre attention. ""$PlayerSirOrMadam, il y a un message pour vous. Il était stocké sur le réseau comm jusqu'à ce que notre code de transpondeur soit enregistré auprès des autorités locales.""","sdr_raoMessage2:""Transférez-le sur ma TriPad.""",
 SDRraoMessage2,DialogOptionSelected,$option == sdr_raoMessage2,"$player.sdr_receivedRaoSummons = true
 BeginConversation rao","Orcus Rao apparaît. Un bon holo ; il semble que le budget de l'Hégémonie prendra en charge les frais de transmission et de mise en cache haut de gamme.
 
@@ -13927,7 +13927,7 @@ SDSErelayMacarioSel,DialogOptionSelected,$option == sdse_visitRelayTalkMacario,,
 
 Mais finalement, Dolos Macario apparaît devant vous.",sdse_visitRelayTalkMacario1:Continuer,
 SDSErelayTransition1,DialogOptionSelected,$option == sdse_visitRelayTransition,"PauseMusic
-Highlight ""high interest""","""$PlayerSirOrMadam, vous allez vouloir voir ça. Capté depuis le relais. Diffusion intégrale, avec priorité absolue sur les bandes commerciales. Le filtrage de contenu l'a signalée comme d'un grand intérêt.""
+Highlight ""grand intérêt""","""$PlayerSirOrMadam, vous allez vouloir voir ça. Capté depuis le relais. Diffusion intégrale, avec priorité absolue sur les bandes commerciales. Le filtrage de contenu l'a signalée comme d'un grand intérêt.""
 
 Une annonce de Sindria, en holoflux. Presque, mais pas tout à fait, en direct.",sdse_andradaDeath1:L'afficher sur votre écran,
 SDSEvisitRelayTalkMacario1,DialogOptionSelected,$option == sdse_visitRelayTalkMacario1,"BeginConversation macario
@@ -14273,7 +14273,7 @@ Hyder écoute quelque chose ; son regard revient vers vous. Elle a l'air inquiè
 ""$PlayerSirOrMadam."" Une petite voix dans votre oreille. 
 
 C'est votre officier des communications. Vous ne vous rappelez pas qu'il ait jamais interrompu ainsi l'une de vos conversations privées.","sdse_relayHyderInterrupt2:""Comms, que se passe-t-il ?""",
-SDSErelayHyderInterrupt2,DialogOptionSelected,$option == sdse_relayHyderInterrupt2,"Highlight ""critical high interest""","""$PlayerSirOrMadam,"" poursuit votre officier des communications, dans un murmure à votre oreille. ""Holoflux du relais, en direct de Sindria - diffusion intégrale, priorité absolue. Le filtrage de contenu l'a signalé comme d'intérêt critique.""
+SDSErelayHyderInterrupt2,DialogOptionSelected,$option == sdse_relayHyderInterrupt2,"Highlight ""intérêt critique""","""$PlayerSirOrMadam,"" poursuit votre officier des communications, dans un murmure à votre oreille. ""Holoflux du relais, en direct de Sindria - diffusion intégrale, priorité absolue. Le filtrage de contenu l'a signalé comme d'intérêt critique.""
 
 ""Capitaine,"" dit Hyder avec toute la dignité qu'elle parvient à retrouver après l'interruption. ""Il y a... des nouvelles. Reprenons cette conversation dans quelques minutes.""","sdse_relayHyderInterrupt3:""D'accord. Je mets la liaison en attente.""
 sdse_relayHyderInterrupt3b:""Qu'est-ce qui peut bien être si important ?""",
@@ -14304,7 +14304,7 @@ HideVisual","""Hyder, terminé,"" dit-elle sèchement, et la connexion bascule e
 
 Le blason de la Marine du Diktat Sindrien.","sdse_andradaDeath1:""Comms - que se passe-t-il ? Transférez le flux.""",
 SDSErelayInterruptCut,DialogOptionSelected,$option == sdse_relayInterruptCut,"$global.sdse_fromCommRelay = true
-Highlight ""critical high interest""
+Highlight ""intérêt critique""
 $hyderCutComms = true 0","""$PlayerSirOrMadam,"" poursuit votre officier des communications, dans un murmure à votre oreille. ""Holoflux du relais, en direct de Sindria - diffusion intégrale, priorité absolue. Le filtrage de contenu l'a signalé comme d'intérêt critique.""","sdse_andradaDeath1:""Bien reçu. Transférez le flux.""",
 SDSErelayFakeLeaveInterrupt,DialogOptionSelected,$option == sdse_relayFakeLeaveInterrupt,HideVisual,"Vous êtes sur le point de donner l'ordre quand- 
 
@@ -14321,7 +14321,7 @@ $faction.id != pirates
 $faction.id != luddic_path
 $faction.id != sindrian_diktat
 RollProbability 0.3","$player.sdse_startedFeedFromDock = true 0
-Highlight ""high interest""
+Highlight ""intérêt critique""
 PauseMusic","""$PlayerSirOrMadam."" C'est votre officier des communications.
 
 ""Le filtrage automatique de contenu a signalé un élément d'intérêt critique sur le réseau local... une annonce de Sindria.""
@@ -14384,7 +14384,7 @@ Les paroles suivantes de Caden n'ont rien de mémorable. Il est chancelant, le v
 ""Mon père,"" Hector a pris la tribune ; jeune, puissant et sûr de lui, ""était un grand homme.""
 
 Son expression est arrogante. Tout en parlant, il lance des regards de défi de part et d'autre, toisant des rivaux imaginaires.",sdse_andradaDeath6:Continuer,
-SDSEandradaDeath6,DialogOptionSelected,$option == sdse_andradaDeath6,"Highlight ""Supreme Executor""
+SDSEandradaDeath6,DialogOptionSelected,$option == sdse_andradaDeath6,"Highlight ""Exécuteur Suprême""
 Call $global.sdse_ref makeHectorSupremeExecutor
 SetPersonHidden andrada true
 EndConversation DO_NOT_FIRE
@@ -14532,7 +14532,7 @@ $player.sdse_itsPersonal","C'est donc personnel.
 Vous vous consacrerez à un but par-dessus tout : la destruction de Dolos Macario.
 
 Qui sont ses ennemis ? Qui se retournera contre lui, qui vous aidera à saboter ses machinations ? Il est temps de faire appel à leurs ressources. ","sdse_introEndLoyalDestroyMac2:Continuer
-#defaultLeave:Disconnect from the relay and leave",
+#defaultLeave:Se déconnecter du relais et partir",
 SDSEintroEndLoyalDestroyMac2,DialogOptionSelected,$option == sdse_introEndLoyalDestroyMac2,,"Et qu'en est-il des héritiers ?
 
 Qui soutiendrez-vous comme 'véritable' héritier d'Andrada ?","sdse_introSeqEndLoyalMac6hec:Hector. Que je convaincrai de ma loyauté.
@@ -14586,7 +14586,7 @@ MakeOtherFleetPreventDisengage true","""Spacien indépendant $shipOrFleet,"" dit
 Elle claque des doigts et les comms se coupent.",cutCommLinkNoText:Couper les comms,
 HyderGreetingSDSEcheckA,HyderGreetingSDSEcheck,"Call $global.sdse_ref updateData
 $sdse_stage == VISIT_RELAY
-$global.sdse_talkFirstHyder","SetTextHighlights ""Sindria Relay""",Hyder doit surveiller ses paroles lorsqu'elle s'exprime ouvertement. Mieux vaudrait peut-être entamer cette conversation sur un canal privé via le relais de Sindria.,,
+$global.sdse_talkFirstHyder","SetTextHighlights ""relais de Sindria""",Hyder doit surveiller ses paroles lorsqu'elle s'exprime ouvertement. Mieux vaudrait peut-être entamer cette conversation sur un canal privé via le relais de Sindria.,,
 HyderGreetingForAchilles,HyderGreeting,"$global.sdse_didBarIntro
 $faction.isHostile
 $global.hyderDecidedToBackAchilles
@@ -15311,7 +15311,7 @@ SDSEandradaDeathHyder2c,DialogOptionSelected,"$option == sdse_andradaDeathHyder2
 !$believesAboutSD7S
 !$global.sd7s_toldHyderAboutSons",,"""Voilà donc qu'apparaît un 'fils' d'Andrada. Avec le soutien enthousiaste de Macario."" Un reniflement, puis : ""Celui de Caden l'est manifestement moins.""","sdse_hyderTalkFiles2:""J'ai récupéré des dossiers sur les sept fils de Philip Andrada..."" (expliquer)
 sdse_andradaDeathHyderNoGive:""Avez-vous réfléchi à ce que vous allez faire maintenant ? Le temps presse.""
-#sdse_andradaDeathHyderOut:""I've... got to go. Good luck with Hector.""",
+#sdse_andradaDeathHyderOut:""Je... dois y aller. Bonne chance avec Hector.""",
 SDSEandradaDeathHyderNoGive,DialogOptionSelected,$option == sdse_andradaDeathHyderNoGive,"$sdr_rushedWithoutIntel = true 
 FireAll SDSEhyderSuggestOpts","""Capitaine, je viens à peine de voir ce... clone se proclamer Exécuteur Suprême. C'est...""
 
@@ -15508,7 +15508,7 @@ Il sourit d'un air narquois, ravi de sa propre finesse.
 SDSECadenRelayHint,PopulateOptions,"$id == caden score:1000
 Call $global.sdse_ref updateData
 $sdse_stage == VISIT_RELAY
-$global.sdse_talkFirstCaden","SetTextHighlights ""Sindria Relay""",Les informateurs de Macario pourraient être à l'écoute. Mieux vaudrait peut-être entamer cette conversation sur un canal privé via le relais de Sindria.,,
+$global.sdse_talkFirstCaden","SetTextHighlights ""relais de Sindria""",Les informateurs de Macario pourraient être à l'écoute. Mieux vaudrait peut-être entamer cette conversation sur un canal privé via le relais de Sindria.,,
 SDSECadenTalkOption,PopulateOptions,"$id == caden score:1000
 $player.sdr_sdTalkViaFleets
 $player.sdse_proHector
@@ -15723,7 +15723,7 @@ SDSEcadenPostRelayOut2,DialogOptionSelected,$option == sdse_cadenPostRelayOut2,,
 
 La comm se coupe.",cutCommLink:Couper la liaison comm,
 SDSEachillesDeclaresStart0,SDSEachillesDeclaresCheck2,,PlayCustomMusic music_encounter_neutral,"""$PlayerSirOrMadam."" C'est votre officier des communications.","sdse_achillesDeclaresStart0:""Qu'y a-t-il ?""",
-SDSEachillesDeclares2,DialogOptionSelected,$option == sdse_achillesDeclaresStart0,"Highlight ""high interest""
+SDSEachillesDeclares2,DialogOptionSelected,$option == sdse_achillesDeclaresStart0,"Highlight ""haut intérêt""
 HideVisual
 Call $global.sdse_ref fitCheckAchilles
 SetPersonHidden achilles_andrada true
@@ -15753,7 +15753,7 @@ SDSEachillesDeclare1,DialogOptionSelected,$option == sdse_achillesDeclare1,,"Ach
 Puis il relève les yeux, son regard perçant l'holo. Sa voix se fait plus forte, plus grave.
 
 ""Aidez-moi à libérer Askonia.""",sdse_achillesDeclare2:Continuer,
-SDSEachillesDeclare2,DialogOptionSelected,$option == sdse_achillesDeclare2,"Highlight ""Supreme Executor""","""Je suis l'héritier d'Andrada !""
+SDSEachillesDeclare2,DialogOptionSelected,$option == sdse_achillesDeclare2,"Highlight ""Exécuteur Suprême""","""Je suis l'héritier d'Andrada !""
 
 Achilles prend sa voix de commandement.
 
@@ -15831,7 +15831,7 @@ SDSEachillesDeclareCer1,DialogOptionSelected,$option == sdse_achillesDeclareCer1
 Puis il relève les yeux, le regard perçant dans l'éclairage soigneusement agencé. Sa voix se fait plus forte, plus grave.
 
 ""Aidez-moi à libérer Askonia.""",sdse_achillesDeclareCer2:Continuer,
-SDSEachillesDeclareCer2,DialogOptionSelected,$option == sdse_achillesDeclareCer2,"Highlight ""Supreme Executor""","""Je serai l'héritier d'Andrada !""
+SDSEachillesDeclareCer2,DialogOptionSelected,$option == sdse_achillesDeclareCer2,"Highlight ""Exécuteur Suprême""","""Je serai l'héritier d'Andrada !""
 
 Achilles prend sa voix de commandement.
 
@@ -16545,7 +16545,7 @@ SDRcommissionHintStart,MarketPostDock,"$global.askoniaStandoff
 !$global.sdr_didCommissionHint
 $player.transponderOn
 RollProbability 0.3
-!$market.achillesJustDeclared","Highlight ""diplomatic interest""
+!$market.achillesJustDeclared","Highlight ""intérêt diplomatique""
 PauseMusic","""$PlayerSirOrMadam."" C'est votre officier des communications.
 
 ""Le balayage automatique de contenu a signalé un élément de haute importance sur le réseau local... une annonce concernant Askonia, marquée d'intérêt diplomatique interfactions.""
@@ -16930,21 +16930,21 @@ $player.fcm_faction == sindrian_diktat",,"Les comms se connectent et affichent l
 ""Je suis navré, chers correspondants, mais le devoir m'appelle. Je parcours actuellement le Secteur Persan à la recherche des meilleurs et des plus brillants esprits pour l'Académie de Galatia et serai de retour dans-"" Sa voix prend le bourdonnement d'une insertion générée par algorithme, mais il semble y avoir une sorte d'erreur, car le mot est indéchiffrable.
 
 ""Si vous souhaitez laisser un message...""",cutCommLink:Couper la liaison,
-IscareNotHereA,IscareNotHereOpts,,"SetTextHighlights ""two""
+IscareNotHereA,IscareNotHereOpts,,"SetTextHighlights ""deux""
 $market.iscareNotHere = true 2
 $market.iscareDidNotHere = true","Les comms se connectent et affichent le sourire charmeur d'Arnaud Iscare. Un message commence, mais l'image reste figée.
 
 ""Je suis navré, chers correspondants, mais le devoir m'appelle. Je parcours actuellement le Secteur Persan à la recherche des meilleurs et des plus brillants esprits pour l'Académie de Galatia et serai de retour dans-"" Sa voix prend le bourdonnement d'une insertion générée par algorithme, ""deux jours.""
 
 ""Si vous souhaitez laisser un message...""",cutCommLink:Couper la liaison,
-IscareNotHereB,IscareNotHereOpts,,"SetTextHighlights ""four""
+IscareNotHereB,IscareNotHereOpts,,"SetTextHighlights ""quatre""
 $market.iscareNotHere = true 4
 $market.iscareDidNotHere = true","Les comms se connectent et affichent le sourire charmeur d'Arnaud Iscare. Un message commence, mais l'image reste figée.
 
 ""Je suis navré, chers correspondants, mais le devoir m'appelle. Je parcours actuellement le Secteur Persan à la recherche des meilleurs et des plus brillants esprits pour l'Académie de Galatia et serai de retour dans-"" Sa voix prend le bourdonnement d'une insertion générée par algorithme, ""quatre jours.""
 
 ""Si vous souhaitez laisser un message...""",cutCommLink:Couper la liaison,
-IscareNotHereC,IscareNotHereOpts,,"SetTextHighlights ""one week""
+IscareNotHereC,IscareNotHereOpts,,"SetTextHighlights ""une semaine""
 $market.iscareNotHere = true 7
 $market.iscareDidNotHere = true","Les comms se connectent et affichent le sourire charmeur d'Arnaud Iscare. Un message commence, mais l'image reste figée.
 
@@ -16985,7 +16985,7 @@ IscareACAacknowledgeCredits,IscareOfferAcknowledge,"$global.sdse_playerGaveCredi
 IscareACAacknowledgeSupplies,IscareOfferAcknowledge,"$global.sdse_playerGaveSuppliesACA
 !$didSuppliesAcknowledgement",$didSuppliesAcknowledgement = true,"""Les fournitures que vous avez fournies ont déjà été distribuées à nos rassemblements de fusiliers et de vaisseaux de guerre dans plusieurs États indépendants. Grâce à vous, ils seront bien équipés pour le soulèvement.""",,
 IscareACAneeds,IscareOfferAcknowledge,!$sdse_toldNeeds,"$sdse_toldNeeds = true
-SetTextHighlights ""fuel"" ""credits"" ""Supplies""","""La liste est longue,"" il saisit sa TriPad, mais ne la consulte pas. Peut-être que le simple fait de la tenir l'aide à se souvenir.
+SetTextHighlights ""carburant"" ""crédits"" ""fournitures""","""La liste est longue,"" il saisit sa TriPad, mais ne la consulte pas. Peut-être que le simple fait de la tenir l'aide à se souvenir.
 
 ""Il nous faut du carburant pour les opérations de flotte clandestines. Et des crédits nous aideraient beaucoup pour le recrutement, la collecte de fonds et nos dépenses. Des fournitures, bien sûr. Nous pourrions entraîner nos combattants et nos agents tout en constituant des stocks d'équipement pour le soulèvement.""
 
@@ -17206,7 +17206,7 @@ $faction.id != hegemony
 $faction.id != diktat
 $market.id != kazeron
 !$market.hectorJustDeclared
-!$player.sdse_antiKato","Highlight ""message for you""","Tandis que votre $shipOrFleet échange des signaux avec le contrôle du trafic local, votre officier des comms sollicite votre attention. ""$PlayerSirOrMadam, il y a un message pour vous. Il était en cache dans le réseau comm local jusqu'à ce que notre code de transpondeur soit enregistré auprès du contrôle du trafic orbital.""","sdr_fortunaMessageEarly2:""Transférez-le sur ma TriPad.""",
+!$player.sdse_antiKato","Highlight ""message pour vous""","Tandis que votre $shipOrFleet échange des signaux avec le contrôle du trafic local, votre officier des comms sollicite votre attention. ""$PlayerSirOrMadam, il y a un message pour vous. Il était en cache dans le réseau comm local jusqu'à ce que notre code de transpondeur soit enregistré auprès du contrôle du trafic orbital.""","sdr_fortunaMessageEarly2:""Transférez-le sur ma TriPad.""",
 SDRfortunaMessageEarlyMerc,MarketPostDock,"$global.sdse_inProgress
 !$global.sdse_talkFirstFortuna
 $player.transponderOn
@@ -17220,7 +17220,7 @@ $faction.id != luddic_path
 $faction.id != hegemony
 $faction.id != diktat
 $market.id != kazeron
-!$market.hectorJustDeclared","Highlight ""message for you""","Tandis que votre $shipOrFleet échange des signaux avec le contrôle du trafic local, votre officier des comms sollicite votre attention. ""$PlayerSirOrMadam, il y a un message pour vous. Il était en cache dans le réseau comm local jusqu'à ce que notre code de transpondeur soit enregistré auprès du contrôle du trafic orbital.""","sdr_fortunaMessageEarly2:""Transférez-le sur ma TriPad.""",
+!$market.hectorJustDeclared","Highlight ""message pour vous""","Tandis que votre $shipOrFleet échange des signaux avec le contrôle du trafic local, votre officier des comms sollicite votre attention. ""$PlayerSirOrMadam, il y a un message pour vous. Il était en cache dans le réseau comm local jusqu'à ce que notre code de transpondeur soit enregistré auprès du contrôle du trafic orbital.""","sdr_fortunaMessageEarly2:""Transférez-le sur ma TriPad.""",
 SDRfortunaMessageEarly2,DialogOptionSelected,$option == sdr_fortunaMessageEarly2,"$player.sdse_receivedFortunaReminder = true
 BeginConversation fortuna_kato","Fortuna Kato apparaît. Un bon holo ; elle semble prête à payer les frais de transmission et de mise en cache premium.
 
@@ -17251,7 +17251,7 @@ $faction.id != hegemony
 $faction.id != diktat
 $market.id != kazeron
 !$market.achillesJustDeclared
-!$market.hectorJustDeclared ","Highlight ""message for you""","Tandis que votre $shipOrFleet échange des signaux avec le contrôle du trafic local, votre officier des comms sollicite votre attention. ""$PlayerSirOrMadam, il y a un message pour vous. Il était stocké dans le réseau comm jusqu'à ce que notre code de transpondeur soit enregistré auprès des autorités locales.""","sdr_fortunaMessage2:""Transférez-le sur ma TriPad.""",
+!$market.hectorJustDeclared ","Highlight ""message pour vous""","Tandis que votre $shipOrFleet échange des signaux avec le contrôle du trafic local, votre officier des comms sollicite votre attention. ""$PlayerSirOrMadam, il y a un message pour vous. Il était stocké dans le réseau comm jusqu'à ce que notre code de transpondeur soit enregistré auprès des autorités locales.""","sdr_fortunaMessage2:""Transférez-le sur ma TriPad.""",
 SDRfortunaMessage2,DialogOptionSelected,$option == sdr_fortunaMessage2,"$player.sdr_receivedFortunaSummons = true
 BeginConversation fortuna_kato","Fortuna Kato apparaît. Un bon holo ; elle semble prête à payer les frais de transmission et de mise en cache premium.
 
@@ -17904,7 +17904,7 @@ SDSEreynardDenyToSiyavong,DialogOptionSelected,$option == sdse_reynardDenyToSiya
 $global.sdse_talkToContact = true
 Call $global.sdse_ref updateStage
 Call $global.sdse_ref updateImportantContact
-AddTextSmall ""Contacter Finlay Siyavong"" highlight","Lui, au moins, soutiendra la Ligue Persane plutôt que les intérêts d'une Gens contre une autre.",marketCommDir:Ouvrir l'annuaire comm,
+AddTextSmall ""Contacter Finlay Siyavong"" highlight","Lui, au moins, on peut compter sur lui pour soutenir la Ligue Persane plutôt que les intérêts d'une Gens contre une autre.",marketCommDir:Ouvrir l'annuaire comm,
 SDSEreynardDenyToKato,DialogOptionSelected,$option == sdse_reynardDenyToKato,"$global.sdse_talkFirstFortuna = true
 $global.sdse_talkToContact = true
 Call $global.sdse_ref updateStage
@@ -17929,7 +17929,7 @@ Il regarde hors champ en parlant, vers une vue que vous ne partagez pas. Probabl
 Il sourit pour lui-même, une lueur féroce dans le regard. ""Elle verra que je ne relâche pas mon attention. Et vous pouvez m'aider sur une partie de cela.""","sdse_reynardAboutKato2:""Que proposez-vous ?""",
 SDSEreynardAboutKato2a,DialogOptionSelected,"$option == sdse_reynardAboutKato2
 !$player.helpedUmbraARC","SetTextHighlights ""Imoinu Kato""
-#AddTextSmall ""You have been given fuel and supplies in a storage bay on $entity.name"" highlight
+#AddTextSmall ""Du carburant et des fournitures vous ont été remis dans une baie de stockage sur $entity.name"" highlight
 MarketCMD giveStorage
 MarketCMD addCommodityToStorage supplies 150 TRUE
 MarketCMD addCommodityToStorage fuel 200 TRUE
@@ -18029,7 +18029,7 @@ $market.id != kazeron
 $market.id != yesod
 !$market.achillesJustDeclared 
 !$market.hectorJustDeclared
-#$global.sdr_reynardDoneSDRTalk","Highlight ""message for you""","Tandis que votre $shipOrFleet échange des signaux avec le contrôle du trafic local, votre officier des comms sollicite votre attention. ""$PlayerSirOrMadam, il y a un message pour vous. Il était stocké dans le réseau comm jusqu'à ce que notre code de transpondeur soit enregistré auprès des autorités locales.""","sdr_reynardMessage2:""Transférez-le sur ma TriPad.""",
+#$global.sdr_reynardDoneSDRTalk","Highlight ""message pour vous""","Tandis que votre $shipOrFleet échange des signaux avec le contrôle du trafic local, votre officier des comms sollicite votre attention. ""$PlayerSirOrMadam, il y a un message pour vous. Il était stocké dans le réseau comm jusqu'à ce que notre code de transpondeur soit enregistré auprès des autorités locales.""","sdr_reynardMessage2:""Transférez-le sur ma TriPad.""",
 SDRreynardMessage2,DialogOptionSelected,$option == sdr_reynardMessage2,"$player.sdr_receivedReynardSummonsB = true
 BeginConversation reynard_hannan","Reynard Hannan apparaît. Un bon holo : aucun crédit n'a été épargné pour payer une transmission de qualité supérieure et les frais de mise en cache.
 
@@ -18419,7 +18419,7 @@ FireAll PopulateOptions","""Ma réponse est non.""
 Il prend un air pensif. ""Ce n'est même pas une question de crédits. C'est une question de principe : prendre une décision pour mon entreprise et l'assumer. Si c'est comme ça"", il agite la main, ""que vous gérez vos affaires, grand bien vous fasse. Tenez-moi au courant de la suite.""
 
 Arroyo croise les bras. Il ne cédera pas.",,
-ArroyoSDSEdiscussHelpSwitch2,DialogOptionSelected,$option == arroyo_sdseDiscussHelpSwitch2,"Highlight ""80,000""
+ArroyoSDSEdiscussHelpSwitch2,DialogOptionSelected,$option == arroyo_sdseDiscussHelpSwitch2,"Highlight ""80 000""
 FireAll ArroyoSDSEswitchHelpOpts
 $player.sdr_knowsAboutTTIntervention = true","""Ce n'est pas une question de crédits ? De quoi d'autre ça pourrait bien être une question ? En fait, ne répondez pas. Je m'en fiche.""
 
@@ -18485,7 +18485,7 @@ FireAll PopulateOptions","""Ce cirque fourre-tout de pirates, de fanatiques et d
 Arroyo garde son air méprisant un instant à peine. Sa TriPad émet un signal à la confirmation du transfert de crédits.
 
 ""Bien sûr"", dit-il aimablement. ""Je vais faire monter les sociétés-écrans par mes gens.""",,
-ArroyoSDSEdiscussHelpStop,DialogOptionSelected,$option == arroyo_sdseDiscussHelpStop,"SetTextHighlights ""80,000""
+ArroyoSDSEdiscussHelpStop,DialogOptionSelected,$option == arroyo_sdseDiscussHelpStop,"SetTextHighlights ""80 000""
 DoCanAffordCheck 80000 arroyo_sdseDiscussHelpStop2 true","""Sérieusement ?"" Il regarde de nouveau la TriPad. ""La contrebande d'armes est plus rentable que je ne le pensais. Et plus facile, dans le chaos actuel, ce qui rejoint le point A.""
 
 ""Ça me semble une mauvaise idée d'arrêter alors qu'on est gagnants.""
@@ -18924,7 +18924,7 @@ SDSEarroyoHelpToHectorAndMacCyn,DialogOptionSelected,"$option == arroyo_askForHe
 $global.sdse_proveToMacarioCynical",,"Prochaine étape : faire savoir à Dolos Macario que vous avez obtenu une ligne de soutien supplémentaire pour l'héritier 'légitime', Hector Andrada, ce qui devrait aider à faire pencher la balance en sa faveur. Chaque petit geste compte.
 
 Il sera bien forcé de reconnaître votre valeur malgré son grossier faux pas.",sdse_arroyoHelpToHectorOut:Mais comment ? Le Diktat Sindrien a ordre de tirer sur vous à vue.,
-SDSEarroyoHelpToHectorOut,DialogOptionSelected,$option == sdse_arroyoHelpToHectorOut,"SetTextHighlights ""hack into the relay""
+SDSEarroyoHelpToHectorOut,DialogOptionSelected,$option == sdse_arroyoHelpToHectorOut,"SetTextHighlights ""pirater le relais""
 unset $global.sdse_talkToContact
 unset $global.sdse_talkFirstArroyo
 $global.sdse_visitRelay = true
@@ -19844,7 +19844,7 @@ FireBest DialogOptionSelected","""Ça n'a pas d'importance ?"" Il hausse les sou
 ""Curiosité insatiable mise à part, vos raisons, ou leur prétendue absence, ne me concernent pas. Mais les crédits de Reynard, voilà qui m'intéresse au plus haut point.""
 
 ""D'ailleurs,"" soupire-t-il, ""j'avoue qu'un problème... intéressant a un attrait intrinsèque.""",,
-sdswjoveAntiMacarioDeal,DialogOptionSelected,$option == sdsw_joveAntiMacarioDealOffer,"Highlight ""80,000"" ""80,000""
+sdswjoveAntiMacarioDeal,DialogOptionSelected,$option == sdsw_joveAntiMacarioDealOffer,"Highlight ""80 000"" ""80 000""
 DoCanAffordCheck 80000 sdsw_joveAntiMacarioDealAccept","""J'exigerai des honoraires, une provision, de 80 000 crédits immédiatement, puis 80 000 crédits à la 'livraison' de la cible.""
 
 ""Cela prendra du temps. Mais je saurai comment vous contacter."" Il sourit d'un air carnassier. ""C'est mon métier.""
@@ -19852,13 +19852,13 @@ DoCanAffordCheck 80000 sdsw_joveAntiMacarioDealAccept","""J'exigerai des honorai
 ""Marché conclu ?"" Ses yeux brillent. Avides, même.","sdsw_joveAntiMacarioDealAccept:Transférer les crédits
 sdsw_joveAntiMacarioDealNegotiate:""Peut-être pourrions-nous négocier le montant ?""
 defaultBackConv:""Plus tard, peut-être."" (retour)",
-sdswjoveAntiMacarioDealAgain,DialogOptionSelected,$option == sdsw_joveAntiMacarioDealOfferAgain,"Highlight ""80,000"" ""80,000""
+sdswjoveAntiMacarioDealAgain,DialogOptionSelected,$option == sdsw_joveAntiMacarioDealOfferAgain,"Highlight ""80 000"" ""80 000""
 DoCanAffordCheck 80000 sdsw_joveAntiMacarioDealAccept","""Comme convenu, si vous souhaitez que je découvre où Dolos Macario est allé se terrer, j'exigerai une provision de 80 000 crédits immédiatement et 80 000 crédits à la livraison finale.""
 
 Il sourit, les dents étincelantes. ""Marché conclu ?""","sdsw_joveAntiMacarioDealAccept:Transférer les crédits
 defaultBackConv:""Plus tard, peut-être."" (retour)",
 sdswjoveAntiMacarioDealEarly,DialogOptionSelected,"$option == sdsw_joveAntiMacarioDealOffer
-$sdsw_earlyJoveAsk","Highlight ""80,000"" ""80,000""
+$sdsw_earlyJoveAsk","Highlight ""80 000"" ""80 000""
 DoCanAffordCheck 80000 sdsw_joveAntiMacarioDealAccept","""J'exigerai des honoraires, une provision, de 80 000 crédits immédiatement, puis 80 000 crédits à la 'livraison' de la cible. Et vous, ou vos intermédiaires, devez destituer Dolos Macario de sa charge d'Inspecteur Général en Chef. Une fois cela fait, je ferai ma part pour trouver dans quel trou il sera allé se cacher.""
 
 ""Cela prendra du temps. Mais je saurai comment vous contacter."" Il sourit d'un air carnassier. ""C'est mon métier.""
@@ -19867,7 +19867,7 @@ DoCanAffordCheck 80000 sdsw_joveAntiMacarioDealAccept","""J'exigerai des honorai
 sdsw_joveAntiMacarioDealNegotiate:""Peut-être pourrions-nous négocier le montant ?""
 defaultBackConv:""Plus tard, peut-être."" (retour)",
 sdswjoveAntiMacarioDealAgainEarly,DialogOptionSelected,"$option == sdsw_joveAntiMacarioDealOfferAgain
-$sdsw_earlyJoveAsk","Highlight ""80,000"" ""80,000""
+$sdsw_earlyJoveAsk","Highlight ""80 000"" ""80 000""
 DoCanAffordCheck 80000 sdsw_joveAntiMacarioDealAccept","""Comme convenu, j'exigerai une provision de 80 000 crédits immédiatement et 80 000 crédits à la livraison finale. Vous, ou vos intermédiaires, devez destituer Dolos Macario de sa charge d'Inspecteur Général en Chef. Une fois cela fait, je trouverai où il s'enfuit et vous le livrerai.""
 
 Il sourit, les dents étincelantes. ""Marché conclu ?""","sdsw_joveAntiMacarioDealAccept:Transférer les crédits
@@ -20038,7 +20038,7 @@ SDSWjoveMacarioHowGoes2,DialogOptionSelected,$option == sdsw_joveMacarioHowGoes2
 
 Jove regarde en l'air, ailleurs, comme perdu dans une conversation avec son propre fantôme imaginaire de Macario.","sdsw_joveMacarioHowGoes3:""Donc... vous avez progressé ?""
 cutCommLink:Le laisser à ses réflexions (couper les comms)",
-SDSWjoveMacarioHowGoes3,DialogOptionSelected,$option == sdsw_joveMacarioHowGoes3,"SetTextHighlights ""80,000""
+SDSWjoveMacarioHowGoes3,DialogOptionSelected,$option == sdsw_joveMacarioHowGoes3,"SetTextHighlights ""80 000""
 FireAll PopulateOptions","Son regard revient brusquement sur vous, à travers la liaison.
 
 ""Oui, bien sûr. Comme je l'ai déjà dit, je vous contacterai lorsque je pourrai vous proposer un scénario exploitable.""
@@ -20061,7 +20061,7 @@ $id != eventide
 $id != salamanca
 $id != qaras
 $id != ilm
-RollProbability 0.3","Highlight ""message for you""","Tandis que votre $shipOrFleet échange des signaux avec le contrôle du trafic, votre officier des communications sollicite votre attention. ""$PlayerSirOrMadam, le réseau de communication local a un message pour vous.""","sdsw_joveContact1-1:""Transférez-le sur ma TriPad.""",
+RollProbability 0.3","Highlight ""message pour vous""","Tandis que votre $shipOrFleet échange des signaux avec le contrôle du trafic, votre officier des communications sollicite votre attention. ""$PlayerSirOrMadam, le réseau de communication local a un message pour vous.""","sdsw_joveContact1-1:""Transférez-le sur ma TriPad.""",
 SDSWjoveContact1-1,DialogOptionSelected,$option == sdsw_joveContact1-1,"BeginConversation ko_jove
 $global.sdsw_goToSalamanca = true
 $global.sdsw_didFirstContact = true
@@ -20188,7 +20188,7 @@ $player.transponderOn
 $id != eventide
 $id != salamanca
 $id != qaras
-RollProbability 0.35","Highlight ""message for you""
+RollProbability 0.35","Highlight ""message pour vous""
 FireAll MostLuddicEthosRefresh","Tandis que votre $shipOrFleet échange des signaux avec le contrôle du trafic, votre officier des communications sollicite votre attention. ""$PlayerSirOrMadam, le réseau de communication local a un message pour vous.""","sdsw_joveContact2-1:""Transférez-le sur ma TriPad.""",
 SDSWjoveContact2-1,DialogOptionSelected,$option == sdsw_joveContact2-1,"BeginConversation ko_jove
 $global.sdsw_goToEventide = true
@@ -20237,7 +20237,7 @@ $id != salamanca
 $id != qaras
 $id != ilm
 $id != yesod
-RollProbability 0.3","Highlight ""message for you""
+RollProbability 0.3","Highlight ""message pour vous""
 $global.sdsw_joveAway = true","Tandis que votre $shipOrFleet échange des signaux avec le contrôle du trafic, votre officier des communications sollicite votre attention. ""$PlayerSirOrMadam, le réseau de communication local a un message pour vous.""","sdsw_joveContact3-1:""Transférez-le sur ma TriPad.""",
 SDSWjoveContact3-1,DialogOptionSelected,$option == sdsw_joveContact3-1,"BeginConversation ko_jove
 $global.sdsw_goToYesod = true
@@ -20313,7 +20313,7 @@ FireBest DialogOptionSelected","""Nous avons fait tant de chemin, capitaine, att
 Jove se tait, attendant que le barman pose devant lui la boisson qu'il préfère. Jove la soulève, la hume, en boit une longue et lente gorgée, examine son verre, puis le repose avec soin.
 
 ""Vous voyez, capitaine ? C'est ainsi que l'on fait."" Il vous regarde. ""Correctement.""",,
-SDSWbarJove4,DialogOptionSelected,$option == sdsw_barJove4,"SetTextHighlights ""80,000""
+SDSWbarJove4,DialogOptionSelected,$option == sdsw_barJove4,"SetTextHighlights ""80 000""
 FireAll SDSWbarJoveOpts","Il fait apparaître une TriPad immaculée, la tapote légèrement, puis vous regarde avec un demi-sourire malicieux.
 
 Il vous revient en mémoire une affaire de 80 000 crédits.",,
@@ -20338,7 +20338,7 @@ SDSWbarJoveSelB,DialogOptionSelected,$option == sdsw_barJoveSelB,"AddCredits -80
 AdjustRepActivePerson 3","Il fait disparaître la TriPad.
 
 ""Nous allons sur Ilm.""","sdsw_barJove6:""Nous ?""",
-SDSWbarJoveSelC,DialogOptionSelected,$option == sdsw_barJoveSelC,"SetTextHighlights ""100,000""","Il lève les yeux au ciel.
+SDSWbarJoveSelC,DialogOptionSelected,$option == sdsw_barJoveSelC,"SetTextHighlights ""100 000""","Il lève les yeux au ciel.
 
 ""Oui, hélas, vous ne mentez pas. Vous me mettez dans une position délicate, capitaine. Cette occasion ne dispose que d'une fenêtre strictement limitée et je ne peux garantir qu'elle se représentera.""
 
@@ -20743,7 +20743,7 @@ FireBest DialogOptionSelected","Il lève un doigt. ""Et pour les crédits.""",,
 SDSWilmOutro3e,DialogOptionSelected,$option == sdsw_ilmOutro3e,"$option = sdsw_ilmOutro4 0
 FireBest DialogOptionSelected","""Et moi, d'être payé,"" dit-il.",,
 SDSWilmOutro3e100k,DialogOptionSelected,"$option == sdsw_ilmOutro3e
-$global.sdsw_oweJove100k","SetTextHighlights ""100,000""
+$global.sdsw_oweJove100k","SetTextHighlights ""100 000""
 $option = sdsw_ilmOutro4 0
 FireBest DialogOptionSelected","""Et moi, d'être payé,"" dit-il. ""100 000 crédits de plus, capitaine. N'oubliez pas.""",,
 SDSWilmOutro4,DialogOptionSelected,$option == sdsw_ilmOutro4,AdjustRepActivePerson 10,Son sourire est littéralement radieux.,sdsw_ilmOutro5:Continuer,# more outro thoughts here? Acknowledge motives?
@@ -22123,7 +22123,7 @@ FireAll PostSDRInesisDoneOpts","""Son corps vit"", dit Inesis. Son regard se vid
 Ses yeux, soudain perçants, reviennent vers vous.
 
 ""Capitaine. Je considère notre accord comme inviolable dans des conditions raisonnables, bien entendu, mais j'aimerais proposer une modification de ses termes.""","postSDR_inesisLeoOptA2:""Dans quel sens ?""",
-PostSDRInesisLeoOptAsel2,DialogOptionSelected,$option == postSDR_inesisLeoOptA2,"Highlight ""200,000""
+PostSDRInesisLeoOptAsel2,DialogOptionSelected,$option == postSDR_inesisLeoOptA2,"Highlight ""200 000""
 FireAll PostSDRInesisSellLeoOpts","""Vous avez confié Leonidas à mes soins dans un but... charitable. Mais étant donné que les chances d'une réhabilitation réussie sont minces, peut-être vos crédits pourraient-ils être mieux employés. Je pense pouvoir trouver un acquéreur intéressé par le sujet, qui - soyons clairs - a peu de chances de jamais s'éveiller à la conscience et à la cohérence.""
 
 ""Vous m'avez donné 100 000 crédits pour notre accord. Laissez-moi vous les rembourser, plus 100 000 supplémentaires, soit un total de 200 000 crédits, et vous révoquez les conditions de notre accord.""",,
@@ -22156,7 +22156,7 @@ FireAll PostSDRInesisDoneOpts","""Un plaisir de faire affaire avec vous, capitai
 Vous recevez presque aussitôt la notification d'un transfert de crédits entrant.",,
 PostSDRInesisSellLeoOptCsel,DialogOptionSelected,$option == postSDR_InesisSellLeoC,"AdjustRepActivePerson 1
 $leoFor300k = true 0
-Highlight ""300,000""
+Highlight ""300 000""
 FireAll PostSDRInesisSellLeoOpts","""Une remarque tranchante, capitaine."" Son sourire s'élargit. ""Permettez-moi plutôt de vous proposer un paiement de 300 000 crédits.""",,
 PostSDRInesisSellLeoOptDsel,DialogOptionSelected,$option == postSDR_InesisSellLeoD,FireAll PostSDRInesisDoneOpts,"Inesis hausse les épaules.
 
