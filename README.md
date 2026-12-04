@@ -33,7 +33,9 @@
 | Factions et grades | .faction, default_ranks.json | ✅ |
 | Planètes, marchandises, industries | planets.json, commodities.csv, etc. | ✅ |
 | Codex manuel (combat, techno, UI) | spacers_manual_*.txt | ✅ |
-| Noms de vaisseaux (2187+) | ship_names.json | ✅ |
+| Noms de vaisseaux (27 listes, toutes les factions) | ship_names.json | ✅ |
+| Désignations des coques (Frégate, Croiseur lourd…) et rôles d'escadrille | ship_data.csv, wing_data.csv | ✅ |
+| Pronoms et accords (« il/elle », « sa tête », « Vos forces ont été écrasées ») | plugin Java | ✅ |
 
 ## Limitations connues
 
@@ -42,7 +44,7 @@ Certains textes restent en anglais car ils sont codés en dur dans le moteur Jav
 - Labels du Codex ("Ships", "Logistical data")
 - Labels combat (FLUX, HULL, CR)
 - Écran de création de personnage ("Name", "Sector Age")
-- Variables de genre ("Un woman", "Un man")
+- Effets détaillés des compétences et renseignements de campagne ("System Bounty", "days remaining")
 
 ## Signaler un bug
 

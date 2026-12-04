@@ -1,10 +1,43 @@
 # Changelog
 
+## [v2.1.1] - 2026-11-29
+
+> Compatible **Starsector 0.98.5a (hotfix RC9)**. Version corrective de la v2.1.0 : textes restés en anglais ou coupés, fichiers non alignés sur la 0.98.5a, pronoms anglais dans les dialogues.
+
+### Corrigé : dialogues
+
+- **Pronoms et mots variables en français** : « il/elle », « homme/femme », « monsieur/madame », « flotte/vaisseau »… Le jeu insérait les mots anglais (« Un woman », « He semble ») dans environ 2 900 passages traduits (#55). Le pack fournit désormais ses propres valeurs, uniquement pour ses dialogues : ceux des autres mods ne changent pas.
+- **Possessifs accordés** : « son/sa/ses » s'accorde désormais avec le nom qui suit (« sa tête », « ses yeux », « son épaule ») et non plus avec le genre du personnage, qui donnait « son tête » ou « sa yeux » dans 855 passages (#173).
+- **Combat** : « Vos forces ont été écrasées », « Votre camp a été défait » au lieu de « Your forces were écrasée » ; « La flotte Ligue Persane », « Le vaisseau », « Votre flotte » au lieu de « La fleet », « Votre ship » (#26).
+- « indépendant » et « réfugié » accentués (« sous contrôle indépendant »).
+- **166 dialogues tronqués complétés** (quête de l'Académie de Galatia et d'Elek, épaves, missions de Bornanew) : la traduction s'arrêtait en pleine phrase ou sautait des paragraphes. Une option de la recherche des sondes, réduite à « Continuer », retrouve sa réplique.
+- **Quête de Bornanew et Menes** : 6 phrases courtes restées en anglais au milieu du français (« A troubled look crosses his face. ») sont traduites.
+- **Quête du Hamatsu** : les répliques sont entre guillemets doubles comme dans le reste du jeu (13 textes).
+- **128 dialogues gardaient des paragraphes, options ou messages en anglais** au milieu du français : traduits (#165).
+- **Surlignages** : 179 dialogues surlignaient des mots anglais absents du texte français (montants, noms) ; ils surlignent de nouveau le bon passage.
+- **Choix de dialogue** : 5 options avaient un identifiant ou un ordre différent de la 0.98.5a (Académie de Galatia, Diktat) (#160).
+- Jaspis au féminin (#174), « Démarque » unifié (#169), « Académie de Galatia » unifiée, « Onslaught Mk.I » non traduit (nom de classe), montant de 100 000 crédits rétabli (Diktat), accents.
+
+### Corrigé : fichiers alignés sur la 0.98.5a
+
+- **Noms de vaisseaux** : les 27 listes du jeu sont livrées (12 auparavant, souvent incomplètes). Les factions des listes manquantes, comme la Ligue Persane, retrouvent leurs noms (#161).
+- **Écran des renseignements** : onglets d'avant la 0.98 retirés (Contacts, Local, Missions et Primes forcés en tête), onglet Exploration rétabli.
+- **Astuces de chargement** : 55 astuces de la 0.98.5a (2 manquaient, plusieurs avaient changé).
+- **Textes de mission** : fins manquantes de « Turning the Tables » et « For the Greater Lud » (#129).
+- **Descriptions** : 48 textes complétés ou retraduits, surtout dans la galerie, dont 21 ne traduisaient pas l'anglais.
+
+### Ajouté
+
+- **Désignations des coques** traduites : Frégate, Croiseur lourd, Astroporteur, Cargo de combat… (154 coques).
+- **Rôle des escadrilles** traduit : Bombardier, Chasseur lourd, Défense de point…
+- Factions **Habitant du Voile** et **Menace** ; postes « Gouverneur militaire » (Hégémonie) et « Directeur des Acquisitions Spéciales » (Tri-Tachyon) ; marchandises « Fusiliers » et « Volatils » ; planète désertique, sonde, structure abandonnée.
+- Merci à **almohad789** : la PR publique #152 a fourni les désignations, les rôles d'escadrille et plusieurs noms repris ici.
+
 ## [v2.1.0] - 2026-11-28
 
 > Compatible **Starsector 0.98.5a (hotfix RC9)**. Inclut tout le contenu des v2.0.16 et v2.0.17, jamais publiées. QA validée : 3 sessions de jeu consécutives depuis zéro avec Nexerelin + LazyLib + MagicLib + LunaLib, zéro crash.
 
-### Ajouté — Contenu de la 0.98.5a traduit
+### Ajouté : contenu de la 0.98.5a traduit
 
 - **Conclusion de l'histoire du Diktat Sindrien** : les 4 798 dialogues du nouveau fichier du jeu (`rules/askoniaCrisis2.csv`) sont traduits.
 - **Dialogues nouveaux de la 0.98.5a** (`rules.csv`) : tous traduits.
@@ -13,7 +46,7 @@
 - **Mods de coque** « Maintenance Réduite » et « Systèmes Manuels », marchandise « Pièces de qualité Domaine », faction « Réformateurs Sindriens ».
 - 11 grades et postes nouveaux (Officier du Personnel, Parrain de la Pègre, Noyaux IA…) ; les ajouts proposés par Ferno (#147) étaient déjà intégrés. Entité « Base Astéroïdale ».
 
-### Corrigé — Compatibilité 0.98.5a
+### Corrigé : compatibilité 0.98.5a
 
 - **Dialogues** : la logique (conditions, déclencheurs, scripts) est celle de la 0.98.5a (hotfix RC9). Avec la 0.98a, le pack ramenait 309 dialogues à leur ancienne logique et annulait des correctifs du jeu (boucles, choix menant nulle part, Volturn, Hector…).
 - 119 dialogues supprimés par le jeu ne sont plus livrés ; 1 005 lignes recopiées telles quelles du jeu ne sont plus livrées (le jeu utilise directement les siennes, rien ne change en partie).
@@ -21,7 +54,7 @@
 - **Infobulles d'achat et de vente de vaisseaux** : format aligné sur le jeu (`%s`).
 - **Mods de coque, compétences, objets, descriptions** : 22 traductions mises à jour selon les nouvelles règles du jeu. « Polarized Armor » devient « Revêtement Polarisé ».
 
-### Corrigé — Qualité
+### Corrigé : qualité
 
 - Variables du jeu (noms, grades, pronoms) : plus aucune perdue dans les dialogues (50 auparavant).
 - Glossaire appliqué aux nouveaux textes : fournitures, fusiliers, Pather, « Brûlez bien ».

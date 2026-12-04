@@ -15,6 +15,7 @@ import com.fs.starfarer.api.characters.MarketConditionSpecAPI;
 import com.fs.starfarer.api.characters.SkillSpecAPI;
 import com.fs.starfarer.api.combat.ShipHullSpecAPI;
 import com.fs.starfarer.api.combat.ShipSystemSpecAPI;
+import com.fs.starfarer.api.loading.FighterWingSpecAPI;
 import com.fs.starfarer.api.loading.AbilitySpecAPI;
 import com.fs.starfarer.api.loading.Description;
 import com.fs.starfarer.api.loading.HullModSpecAPI;
@@ -33,7 +34,7 @@ import java.util.Map;
 import java.util.Set;
 
 /**
- * Plugin principal du mod de traduction FR — v2.1.0.
+ * Plugin principal du mod de traduction FR — v2.1.1.
  *
  * Approche : traduction runtime (pas de replace sur les CSVs specs).
  * Les dictionnaires ship_data, hull_mods, ship_systems, special_items,
@@ -55,10 +56,13 @@ public class FrenchLangModPlugin extends BaseModPlugin {
 
     private static final Logger log = Global.getLogger(FrenchLangModPlugin.class);
     private static final String PLUGIN_CLASS = "data.scripts.FrenchLangModPlugin";
+    private static final String[] RULE_FILES = {"data/campaign/rules.csv", "data/campaign/rules/askoniaCrisis2.csv"};
+    /** Ids des règles des AUTRES mods : elles gardent les variables anglaises (#55). */
+    private static final java.util.Set<String> RULE_IDS = new java.util.HashSet<String>();
 
     @Override
     public void onApplicationLoad() throws Exception {
-        log.info("=== French Language Pack v2.1.0 ===");
+        log.info("=== French Language Pack v2.1.1 ===");
         log.info("Mode : runtime translation (no replace)");
 
         String modId = findOurModId();
@@ -73,6 +77,7 @@ public class FrenchLangModPlugin extends BaseModPlugin {
         patchWeaponData(modId);
         patchHullMods(modId);
         patchShipSystems(modId);
+        patchWings(modId);
         patchSpecialItems(modId);
         patchMarketConditions(modId);
         patchCommodities(modId);
@@ -82,6 +87,7 @@ public class FrenchLangModPlugin extends BaseModPlugin {
         patchAbilities(modId);
         patchSubmarkets(modId);
         patchAptitudes(modId);
+        loadRuleIds(modId);
 
         log.info("=== French Language Pack loaded ===");
     }
@@ -92,11 +98,39 @@ public class FrenchLangModPlugin extends BaseModPlugin {
         log.info("FrenchCampaignPlugin registered");
         Global.getSector().addTransientScript(new FrenchPromptTranslator());
         log.info("FrenchPromptTranslator registered");
+        // Générateur FR ajouté à la première image, après celui du jeu (#55) : voir FrenchRuleTokensInstaller.
+        Global.getSector().addTransientScript(new FrenchRuleTokensInstaller(RULE_IDS));
     }
 
     // ─────────────────────────────────────────────────────────────────────────
     // Utility
     // ─────────────────────────────────────────────────────────────────────────
+
+    private void loadRuleIds(String modId) {
+        RULE_IDS.clear();
+        Set<String> ours = new HashSet<String>();
+        for (String path : RULE_FILES) ours.addAll(ruleIdsOf(path, modId));
+        for (ModSpecAPI mod : Global.getSettings().getModManager().getEnabledModsCopy()) {
+            if (mod.getId().equals(modId)) continue;
+            for (String path : RULE_FILES) RULE_IDS.addAll(ruleIdsOf(path, mod.getId()));
+        }
+        log.info("[FR] Rule ids : " + ours.size() + " in pack, " + RULE_IDS.size() + " from other mods (kept English)");
+    }
+
+    /** Ids d'un fichier de règles d'un mod ; vide si le mod n'a pas ce fichier. */
+    private Set<String> ruleIdsOf(String path, String modId) {
+        Set<String> ids = new HashSet<String>();
+        try {
+            JSONArray rows = Global.getSettings().loadCSV(path, modId);
+            for (int i = 0; i < rows.length(); i++) {
+                String id = rows.getJSONObject(i).optString("id", "").trim();
+                if (!id.isEmpty() && !id.startsWith("#")) ids.add(id);
+            }
+        } catch (Exception e) {
+            log.debug("[FR] " + modId + " : pas de " + path + " (" + e.getMessage() + ")");
+        }
+        return ids;
+    }
 
     /**
      * Trouve l'ID de notre mod en cherchant le mod dont le plugin class correspond.
@@ -229,6 +263,19 @@ public class FrenchLangModPlugin extends BaseModPlugin {
             if (setIfPresent(row, "name", v -> spec.setName(v))) patched++;
         }
         log.info("[FR] ship_systems patched : " + patched + " fields");
+    }
+
+    /** Rôle des escadrilles (« role desc » de wing_data.csv), apport de la PR publique #152. */
+    private void patchWings(String modId) {
+        Map<String, JSONObject> dict = loadTranslationMap("data/i18n/wing_data.csv", modId, "id");
+        log.info("[FR] wing_data dict size : " + dict.size());
+        int patched = 0;
+        for (FighterWingSpecAPI spec : Global.getSettings().getAllFighterWingSpecs()) {
+            JSONObject row = dict.get(spec.getId());
+            if (row == null) continue;
+            if (setIfPresent(row, "role desc", v -> spec.setRoleDesc(v))) patched++;
+        }
+        log.info("[FR] wing_data patched : " + patched + " fields");
     }
 
     private void patchSpecialItems(String modId) {

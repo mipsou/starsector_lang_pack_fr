@@ -1,2 +1,155 @@
 id,name,designation
-onslaught_mk1,Assaut Mk.I,
+attack_swarm,,Essaim
+shrouded_vortex,,Vortex Voilé
+shrouded_ejecta,,Éjecta Voilé
+wolf,,Frégate
+hound,,Cargo de Combat
+vanguard,,Frégate Lourde
+hyperion,,Canonnière Avancée
+mercury,,Navette
+hermes,,Navette
+lasher,,Frégate
+omen,,Frégate
+tempest,,Frégate
+brawler,,Canonnière
+vigilance,,Frégate
+dram,,Pétrolier
+afflictor,,Frégate de Phase
+shade,,Frégate de Phase
+ox,,Remorqueur
+cerberus,,Cargo de Combat
+monitor,,Frégate
+shepherd,,Ravitailleur de Drones
+kite,,Navette
+mudskipper,,Transport Civil
+centurion,,Frégate Lourde
+scarab,,Frégate Lourde
+wayfarer,,Cargo de Combat
+lumen,,Vaisseau-Drone
+glimmer,,Vaisseau-Drone
+gremlin,,Frégate de Phase
+shard_left,,Éclat Senestre
+shard_right,,Éclat Dextre
+skirmish_unit,,Unité d'Escarmouche
+condor,,Astroporteur Léger
+buffalo,,Cargo
+gemini,,Cargo de Combat
+tarsus,,Cargo
+valkyrie,,Transport de Troupes
+phantom,,Transport de Phase
+mule,,Cargo de Combat
+phaeton,,Pétrolier
+crig,,Plateforme de Récupération
+nebula,,Transport Civil
+harbinger,,Destroyer de Phase
+fulgent,,Vaisseau-Drone
+scintilla,,Porte-Drones
+drover,,Astroporteur Léger
+shrike,,Destroyer Léger
+facet,,Facette
+overseer_unit,,Unité de Supervision
+assault_unit,,Unité d'Assaut
+shrouded_tendril,,Vrille Voilée
+falcon,,Croiseur Léger
+eagle,,Croiseur
+champion,,Croiseur Lourd
+venture,,Croiseur
+apogee,,Croiseur
+dominator,,Croiseur Lourd
+eradicator,,Croiseur Rapide
+aurora,,Croiseur
+doom,,Croiseur de Phase
+grendel,,Croiseur de Phase
+heron,,Astroporteur Rapide
+gryphon,,Croiseur Lance-Missiles
+starliner,,Transport Civil
+mora,,Astroporteur
+colossus,,Cargo Lourd
+colossus2,,Cargo Modifié
+colossus3,,Cargo Modifié
+revenant,,Ravitailleur de Phase
+brilliant,,Croiseur-Drone
+apex,,Vaisseau-Drone Lourd
+fury,,Croiseur Léger
+anubis,,Croiseur Expérimental
+hive_unit,,Unité Ruche
+standoff_unit,,Unité de Ligne
+shrouded_eye,,Œil Voilé
+shrouded_maelstrom,,Maelström Voilé
+onslaught,,Cuirassé
+onslaught_mk1,,Cuirassé
+astral,,Astroporteur
+atlas,,Supercargo
+atlas2,,Supercargo Modifié
+conquest,,Croiseur de Bataille
+paragon,,Cuirassé
+odyssey,,Croiseur de Bataille
+prometheus,,Pétrolier
+prometheus2,,Pétrolier Modifié
+legion,,Astroporteur de Bataille
+guardian,,Cuirassé-Drone
+radiant,,Cuirassé-Drone
+ziggurat,,Vaisseau de Phase
+pegasus,,Cuirassé
+retribution,,Croiseur de Bataille
+nova,,Croiseur de Bataille-Drone
+fabricator_unit,,Unité de Fabrication
+shrouded_maw,,Gueule Voilée
+shuttlepod,,Capsule
+station_small,,Petite Station Orbitale
+station_derelict_survey_mothership,,Vaisseau-Mère d'Exploration du Domaine
+station1,,Station Orbitale
+station1_midline,,Station Orbitale
+station1_hightech,,Station Orbitale
+station2,,Station de Combat
+station2_midline,,Station de Combat
+station2_hightech,,Station de Combat
+station3,,Forteresse Stellaire
+station3_midline,,Forteresse Stellaire
+station3_hightech,,Forteresse Stellaire
+module_bastion_pd1,,Bastion DP 1
+module_armour1,,Blindage de Station
+module_armour2,,Blindage de Station
+module_blocker1,,Éperon Structurel de Station
+module_blocker2,,Éperon Structurel de Station
+module_blocker2b,,Éperon Structurel de Station
+module_blocker2c,,Éperon Structurel de Station
+module_armour3,,Éperon Structurel de Station
+module_armour4,,Éperon Structurel de Station
+module_armour5,,Éperon Structurel de Station
+module_decor_midline1,,Extension de Station
+module_decor_midline2,,Extension de Station
+platform1,,Plateforme d'Armes
+module_large1_lowtech,,Module de Combat Lourd
+module_large2_lowtech,,Module de Soutien Lourd
+module_bastion1_lowtech,,Bastion DP
+module_citadel1_lowtech,,Citadelle Lourde
+module_midline_broadside,,Module de Bordée Lourd
+module_midline_citadel,,Batterie de Station Lourde
+module_midline_support,,Module de Soutien Lourd
+module_midline_bastion,,Module de Soutien Léger
+module_hightech_shield,,Module de Bouclier
+module_hightech_citadel,,Citadelle Lourde
+module_hightech_hangar,,Module Hangar
+module_hightech_armour,,Blindage de Station
+module_hightech_strut,,Extension de Station
+module_hightech_attack,,Batterie de Station
+derelict_mothership_pod_s_right,,"Nacelle d'Armes, Petite"
+derelict_mothership_pod_m_right,,"Nacelle d'Armes, Moyenne"
+derelict_mothership_pod_m_left,,"Nacelle d'Armes, Moyenne"
+derelict_mothership_pod_engine_left,,"Nacelle d'Armes, Arrière"
+derelict_mothership_bow_module,,Module de Bouclier de Proue
+derelict_mothership_sensor_mast,,Mât de Senseurs de Proue
+remnant_station1,,Station des Vestiges
+remnant_station2,,Nexus des Vestiges
+remnant_armour1,,Blindage de Station des Vestiges
+remnant_armour2,,Blindage de Station des Vestiges
+remnant_armour3,,Blindage de Station des Vestiges
+remnant_weapon_platform1,,Plateforme d'Armes des Vestiges
+remnant_weapon_platform2,,Plateforme d'Armes des Vestiges
+remnant_weapon_platform3,,Plateforme d'Armes des Vestiges
+remnant_shield1,,Citadelle de Station des Vestiges
+remnant_shield2,,Citadelle de Station des Vestiges
+remnant_hangar1,,Hangar de Station des Vestiges
+module_onslaught_armor_left,,Module Brassard
+module_onslaught_armor_right,,Module Brassard
