@@ -12,6 +12,7 @@
 			"patrolCommander":{"name":"Commandant de patrouille"},
 			"fleetCommander":{"name":"Commandant de flotte"},
 			"baseCommander":{"name":"Commandant de base"},
+			"militaryAdministrator":{"name":"Gouverneur militaire"},
 		},
 	},
 }

@@ -1,0 +1,14 @@
+{
+	id:"threat",
+	"displayName":"Menace",
+	"displayNameWithArticle":"la Menace",
+	"displayNameLong":"Menace",
+	"displayNameLongWithArticle":"la Menace",
+	"personNamePrefixAOrAn":"une",
+	"displayNameIsOrAre":"est",
+	"fleetTypeNames":{
+		"patrolSmall":"Première Frappe",
+		"patrolMedium":"Deuxième Frappe",
+		"patrolLarge":"Troisième Frappe",
+	},
+}

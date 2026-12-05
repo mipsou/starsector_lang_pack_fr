@@ -70,6 +70,18 @@ public class FrenchFleetInteractionDialogPlugin extends FleetInteractionDialogPl
     // Points d'entree
     // ------------------------------------------------------------------
 
+    /**
+     * Mots anglais que getString vanilla insère dans nos textes strings.json :
+     * $yourForcesWereOrYourSideWas (« Your forces were » / « Your side was ») et
+     * $fleetOrShip / $playerFleetOrShip (« fleet », « ship », « fighter wing »).
+     * Le texte FR garde ses variables ; seul le rendu est corrigé ici.
+     */
+    @Override
+    protected String getString(String id) {
+        String s = super.getString(id);
+        return s == null ? null : FrenchFleetText.frenchSubstitutions(s);
+    }
+
     @Override
     public void init(InteractionDialogAPI dialog) {
         super.init(dialog);
