@@ -43,6 +43,16 @@
 		"nameInText":"sonde",
 		"shortName":"sonde"
 	},
+	"generic_probe_active":{
+		"defaultName":"Sonde",
+		"nameInText":"sonde",
+		"shortName":"sonde"
+	},
+	"derelict_vambrace":{
+		"defaultName":"Structure Abandonnée",
+		"nameInText":"structure abandonnée",
+		"shortName":"structure abandonnée"
+	},
 	"test_station":{
 		"defaultName":"Station Latérale"
 	},
@@ -66,7 +76,7 @@
 		"defaultName":"Station Latérale"
 	},
 	"station_galatia":{
-		"defaultName":"Station de l'Académie Galatia"
+		"defaultName":"Station de l'Académie de Galatia"
 	},
 	"station_side02":{
 		"defaultName":"Station Latérale"
