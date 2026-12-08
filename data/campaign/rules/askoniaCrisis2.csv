@@ -20222,6 +20222,124 @@ FireBest MarketPostDock","Eventide, système Samarra. Le domaine Jensulte. Balar
 Avoir l'air luddique.
 
 Jove semble incapable, ou peu désireux, de faire simple.",,
+SDSWjoveEventideVisitOpt,PopulateOptions,"$market.id == eventide
+$menuState == main
+$global.sdsw_goToEventide
+!$global.sdsw_goToEventideDone",FireAll SDSWjoveEventideVisitOptCheck,,50:sdsw_joveEventideVisit:Prendre une navette jusqu'au domaine Jensulte,
+SDSWjoveEventideVisitOptCheck,SDSWjoveEventideVisitOptCheck,!$player.transponderOn,"SetEnabled sdsw_joveEventideVisit false
+SetTooltip sdsw_joveEventideVisit ""Le domaine Jensulte est ceinturé de défenses sol-espace. Il faudra un signal de transpondeur valide pour approcher sans danger.""",,,
+SDSWjoveEventideVisitOptCheckB,SDSWjoveEventideVisitOptCheck,!$player.sdtu_weaponNone,"SetTooltip sdsw_joveEventideVisit ""Et n'oubliez pas de prendre une arme.""",,,
+SDSWjoveEventideVisitSel,DialogOptionSelected,$option == sdsw_joveEventideVisit,ShowLargePlanet,"Votre navette effectue une insertion standard sur une orbite de stationnement basse. La procédure habituelle ne demande qu'une courte attente, le temps que votre pilote sollicite l'autorisation d'approche. Le domaine Jensulte a, bien entendu, des exigences un peu plus strictes.
+
+""$PlayerSirOrMadam."" La voix de votre pilote, dans l'interphone de la navette. ""Le contrôle du trafic, euh, aimerait confirmer certains points.""","sdsw_joveEventideVisit1:""Passez-les-moi.""",
+SDSWjoveEventideVisit1,DialogOptionSelected,$option == sdsw_joveEventideVisit1,,"Les communications grésillent, puis une voix à l'ennui très professionnel se fait entendre.
+
+""Ici le contrôle du complexe Jensulte. Veuillez confirmer votre identité, $PlayerFirstName Rahu.""","sdsw_joveEventideVisit2a:""Euh. Oui, c'est bien moi. Et jour béni à vous."" (mensonge)
+sdsw_joveEventideVisit2b:""Je suis $PlayerFirstName, je viens voir 'Balaram Rahu'.""
+sdsw_joveEventideVisit2c:""Non, je suis $PlayerName. Je suis ici pour retrouver Dolos Macario."" (vérité)",
+SDSWjoveEventideVisit2a,DialogOptionSelected,$option == sdsw_joveEventideVisit2a,"$player.ethosLiar++
+$option = sdsw_joveEventideVisit3 0
+FireBest DialogOptionSelected","""Confirmé, merci. Transmission de la trajectoire d'approche.""",,
+SDSWjoveEventideVisit2b,DialogOptionSelected,$option == sdsw_joveEventideVisit2b,"$option = sdsw_joveEventideVisit3 0
+FireBest DialogOptionSelected","""Confirmé, merci, $PlayerFirstName Rahu. Transmission de la trajectoire d'approche.""",,
+SDSWjoveEventideVisit2c,DialogOptionSelected,$option == sdsw_joveEventideVisit2c,"$player.ethosTruth++
+$global.sdsw_eventideToldTruth = true
+$option = sdsw_joveEventideVisit3 0
+FireBest DialogOptionSelected","""Confirmé, merci, $PlayerFirstName Rahu. Transmission de la trajectoire d'approche.""
+
+Rien dans la voix ne laisse entendre que vous ayez dit quoi que ce soit d'anormal.
+
+L'œuvre de Jove ? Assurément. Mais fait-il preuve de prudence, ou d'un manque de confiance en votre capacité - ou votre volonté - à mentir pour servir ses manigances ?",,
+SDSWjoveEventideVisit3,DialogOptionSelected,$option == sdsw_joveEventideVisit3,ShowDefaultVisual,"* * * 
+
+Vous voici en haute atmosphère, la navette vibrant à peine dans l'air raréfié, et vous apercevez les piliers du domaine Jensulte qui s'élèvent à l'horizon.
+
+Les colonnes radieuses en matrice de diamant brillent sous la lumière des miroirs. Elles montent la garde sur un plateau verdoyant et ensoleillé qui domine une vaste plaine obscure, piquetée de projecteurs en file qui dessinent les voies de transport, les entrepôts et les blocs bas d'habitations.",sdsw_joveEventideVisit4:Continuer,
+SDSWjoveEventideVisit4,DialogOptionSelected,$option == sdsw_joveEventideVisit4,FireBest SDSWjoveEventideVisitWep,"Au port de navettes, un sous-intendant vient à votre rencontre. Il est accompagné de gardes de la maison en tenue d'apparat, même si leur posture, à la fois prête et détendue, trahit un véritable entraînement au combat.
+
+""Ah, $PlayerSirOrMadam Rahu. Bienvenue au domaine Jensulte"", dit le sous-intendant. Il jauge du regard vos propres gardes du corps.
+
+""J'ignorais qu'un parent - par alliance, je suppose - de notre nouveau jardinier en chef était si... distingué.""
+
+Il s'incline.
+
+""On vous attend, bien entendu. Veuillez me suivre. Et, euh, je vous souhaite un jour béni"", ajoute-t-il avec une charité presque condescendante.",sdsw_joveEventideVisit5:Le suivre,
+SDSWjoveEventideVisitWep1a,SDSWjoveEventideVisitWep,!$player.sdtu_gotWeapon,,"Le sous-intendant ne fait aucun commentaire sur votre arme de poing réglementaire. Pour un officier de vaisseau sur Eventide, elle va de soi.",,
+SDSWjoveEventideVisitWep1b,SDSWjoveEventideVisitWep,$player.sdtu_weaponNone,,"Vous ne portez aucune arme dissimulée - vous savez que votre corps, guidé par un esprit tout entier tendu vers son but, est la plus redoutable de toutes les armes.",,
+SDSWjoveEventideVisitWep1c,SDSWjoveEventideVisitWep,$player.sdtu_weaponGrenade,,Le sous-intendant ne fait aucun commentaire sur la poignée de petites grenades en plastique cachées dans votre manteau. Impossible de savoir si elles n'ont pas été détectées ou s'il serait malvenu d'en parler.,,
+SDSWjoveEventideVisitWep1d,SDSWjoveEventideVisitWep,$player.sdtu_weaponPistol,,"Le sous-intendant ne fait aucun commentaire sur votre arme de poing, un pistolet noir mat.",,
+SDSWjoveEventideVisitWep1e,SDSWjoveEventideVisitWep,$player.sdtu_weaponKnife,,Le sous-intendant ne fait aucun commentaire sur le vibrocouteau en céramique caché dans votre manteau. Impossible de savoir si c'est parce qu'il n'a pas été détecté ou parce qu'il serait malvenu d'en parler.,,
+SDSWjoveEventideVisitWep1f,SDSWjoveEventideVisitWep,$player.sdtu_weaponSpray,,Le sous-intendant ne fait aucun commentaire sur le pulvérisateur de poison caché dans votre manchette. Impossible de savoir si c'est parce qu'il n'a pas été détecté ou parce qu'il serait malvenu d'en parler.,,
+SDSWjoveEventideVisitWep1g,SDSWjoveEventideVisitWep,$player.sdtu_weaponWire,,Le sous-intendant ne fait aucun commentaire sur le fil monomoléculaire caché dans un faux bout de doigt. Impossible de savoir si c'est parce qu'il n'a pas été détecté ou parce qu'il serait malvenu d'en parler.,,
+SDSWjoveEventideVisitWep1h,SDSWjoveEventideVisitWep,$player.sdtu_weaponSword,,"Le sous-intendant ne fait aucun commentaire sur l'épée d'officier que vous portez. Parmi les classes supérieures d'Eventide, porter une telle arme serait, bien entendu, tout à fait courant.",,
+SDSWjoveEventideVisit5,DialogOptionSelected,$option == sdsw_joveEventideVisit5,,"* * *
+
+Au troisième carillon à la porte des quartiers du jardinier en chef, en autant de minutes, le sous-intendant est de plus en plus embarrassé.","sdsw_joveEventideVisit5b:""Il est peut-être dans les jardins ?""",
+SDSWjoveEventideVisit5b,DialogOptionSelected,$option == sdsw_joveEventideVisit5b,,"""Toutes mes excuses, il doit y avoir un dysfonctionnement"", explique-t-il en sortant un petit datapad qu'il tapote. ""Euh. D'après son bracelet d'accès, il devrait être juste à l'intérieur.""
+
+""Le nouveau jardinier en chef n'est plus tout jeune, je-"" Le sous-intendant se tourne vers vous, plus embarrassé encore - et désormais inquiet - d'avoir laissé entendre qu'un membre de votre famille pourrait être souffrant.
+
+Même si ce n'est que par alliance.","sdsw_joveEventideVisit6:""Nous devrions aller voir s'il va bien, vous ne croyez pas ?""",
+SDSWjoveEventideVisit6,DialogOptionSelected,$option == sdsw_joveEventideVisit6,,"""Oui, bien sûr"", dit-il, visiblement soulagé qu'on l'autorise à agir.
+
+Le sous-intendant parle dans un communicateur. ""Sécurité. Ici le sous-intendant Zhou. Confirmé. Auriez-vous l'obligeance de déverrouiller la porte principale des quartiers du jardinier en chef ?""
+
+Ses yeux croisent les vôtres et se dérobent aussitôt. ""Possible urgence médicale"", ajoute-t-il dans le communicateur.
+
+Une trousse médicale est apparue entre les mains de l'un des gardes de la maison, et la main de l'autre repose, prête mais détendue, sur ce qui ne peut être qu'une arme dissimulée.
+
+Vous vous surprenez dans la même posture.
+
+La porte émet un carillon amical et vous entendez un petit verrou se libérer.",sdsw_joveEventideVisit7:Observer attentivement,
+SDSWjoveEventideVisit7,DialogOptionSelected,$option == sdsw_joveEventideVisit7,PauseMusic,"Le sous-intendant entrouvre la porte.
+
+""Jardinier en chef Rahu, tout va bien ?"" Un délai poli d'une, deux, trois secondes, puis le sous-intendant fait signe aux gardes de la maison.
+
+Celui qui a l'arme au poing entre le premier, en appelant de nouveau le 'chef Rahu'. Celui qui porte la trousse médicale le suit, puis le sous-intendant.
+
+Vous regardez leurs dos disparaître dans les quartiers.",sdsw_joveEventideVisit8:Vous préparer,
+SDSWjoveEventideVisit8,DialogOptionSelected,$option == sdsw_joveEventideVisit8,ResumeNormalMusic,"Ils appellent encore plusieurs fois Macario par son nom d'emprunt en inspectant chaque pièce de la suite, sans rien trouver d'anormal.
+
+Rien.
+
+Le sous-intendant réapparaît sur le seuil. ""Il n'est pas là, mais..."" Il brandit un bracelet, un élégant anneau d'argent serti d'une bande de quelque pierre verte.
+
+""Il a laissé son bracelet d'accès. Je... je ne comprends pas.""","sdsw_joveEventideVisit9:""Vous ne le retrouverez pas.""",
+SDSWjoveEventideVisit9,DialogOptionSelected,$option == sdsw_joveEventideVisit9,,"* * *
+
+L'homme qui se faisait appeler ""Balaram Rahu"" a complètement disparu. Toutes ses affaires et les outils propres à sa fonction - qu'il n'a occupée que quelques jours - semblent intacts. Il ne manque qu'une paire de bottes de travail, un sécateur et une tenue civile robuste.
+
+Les gardes de la maison Jensulte découvrent un petit pistolet caché dans le double fond d'une valise, ce qui n'est pas jugé particulièrement suspect. Le Secteur n'est pas un endroit tendre, et 'Balaram' avait fait valoir une expérience passée dans la sécurité. C'est en partie ce qui lui a valu le poste.
+
+Votre guide, le sous-intendant, se répand en excuses et vous explique que la maison Jensulte exigera une enquête complète des autorités planétaires.","sdsw_joveEventideVisit10a:""Vous, euh, aurez mon identifiant comm au cas où vous trouveriez quelque chose.""
+sdsw_joveEventideVisit10b:""Ne vous donnez pas cette peine. Balaram n'existe pas.""
+sdsw_joveEventideVisit10c:""Écoutez, vous avez engagé Dolos Macario comme jardinier.""",
+SDSWjoveEventideVisit10a,DialogOptionSelected,$option == sdsw_joveEventideVisit10a,"$option = sdsw_joveEventideVisitEnd 0
+FireBest DialogOptionSelected","""Bien sûr, bien sûr ; et permettez-moi encore une fois de vous présenter mes plus plates excuses. C'est tout à fait sans précédent, et-""",,
+SDSWjoveEventideVisit10b,DialogOptionSelected,$option == sdsw_joveEventideVisit10b,,"Vous observez le visage du sous-intendant tandis qu'il essaie de digérer cette déclaration.
+
+Ses pensées semblent osciller entre l'idée d'être la victime d'une farce élaborée et celle de se trouver en présence de quelqu'un de véritablement fou.","sdsw_joveEventideVisitEnd:Mieux vaut ne pas embrouiller davantage ce pauvre homme
+sdsw_joveEventideVisit10c2:""Une photo vous aiderait-elle ?"" (lui montrer l'image de Macario)",
+SDSWjoveEventideVisit10c,DialogOptionSelected,$option == sdsw_joveEventideVisit10c,,"Vous observez le visage du sous-intendant tandis qu'il essaie de digérer cette déclaration.
+
+Il semble hésiter entre conclure que vous avez un sens de l'humour d'une grossièreté consternante ou - presque aussi gênant - que vous avez peut-être perdu la raison.","sdsw_joveEventideVisit10c2:""Une photo vous aiderait-elle ?"" (montrer votre TriPad)",
+SDSWjoveEventideVisit10c2,DialogOptionSelected,$option == sdsw_joveEventideVisit10c2,,"Le sous-intendant semble soulagé de voir quelqu'un d'un rang social apparemment supérieur prendre la situation en main.
+
+Vous lui montrez une photo de Dolos Macario (même si le sous-intendant connaît sûrement le maître espion du plus grand traître de l'Hégémonie).
+
+""Il y a... une vague ressemblance"", admet-il. ""Mais. Ses cheveux étaient- Mais, mais-"" Il bafouille sans but, cherchant à formuler une nouvelle objection.
+
+Si l'on écarte l'hypothèse de malheureuses coïncidences, il est vrai que l'apparence s'achète et se vend. Il suffit de temps et de crédits, l'un pouvant remplacer l'autre jusqu'à un certain point. La stratégie de Jove semble consister à priver Macario de l'un comme de l'autre.
+
+Il n'y a plus qu'une chose à faire.",sdsw_joveEventideVisitEnd:Quitter cet endroit,
+SDSWjoveEventideVisitEnd,DialogOptionSelected,$option == sdsw_joveEventideVisitEnd,"MarketCMD makeUnimportant eventide sdsw
+unset $global.sdsw_joveAway
+$global.sdsw_goToEventideDone = true
+FireAll PopulateOptions","Vous laissez le sous-intendant dans le hall du port de navettes du domaine. Il n'a toujours pas réussi à décider ce qu'il pense exactement de la situation, qui dépasse largement ses attributions, comme il vous l'a expliqué à plusieurs reprises.
+
+Jove s'est servi de vous pour débusquer un autre des plans de secours de Macario.
+
+La prochaine fois, peut-être.",,
 SDSWjoveContact3Start,MarketPostDock,"!$global.sdsw_missionCompleted
 !$global.sdsw_goToYesod
 $global.sdsw_didSecondContact
