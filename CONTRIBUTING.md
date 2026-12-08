@@ -21,6 +21,10 @@ Merci de votre interet pour ce projet ! Toute aide est la bienvenue.
 - Les contributions passent par le repo prive (dev/QA) avant d'etre poussees vers le public
 - Un test en jeu est requis avant merge
 - Le CSV doit etre valide (structure, colonnes, guillemets)
+- Avant d'ouvrir une PR, lancer les controles avec le dossier `starsector-core` du jeu :
+  - `python tools/check_zero_vanilla.py --vanilla CHEMIN` : aucun contenu du jeu recopie
+  - `python tools/check_translation_integrity.py --vanilla CHEMIN` : variables `$...`, `%s`, `{{...}}` et options de dialogue intactes
+- Pour trouver quoi traduire : `python tools/find_untranslated.py --vanilla CHEMIN --csv reste.csv` liste les textes encore en anglais
 
 ## Systeme de confiance contributeur
 
